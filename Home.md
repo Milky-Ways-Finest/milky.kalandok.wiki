@@ -35,6 +35,6 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 
 ---
 
-[Nyitott témák következő kalandokra](next.md)
+[Nyitott témák következő kalandokra](next)
 
 ---
