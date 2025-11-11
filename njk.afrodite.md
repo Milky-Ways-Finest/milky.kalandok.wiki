@@ -1,6 +1,6 @@
 # Afrodité
 
-Élő hajtómű és az őt "fogadó" űrhajójó neve is, amit a parti a [Hellfaces](./Szervezet:-Hellfaces,-a-pokolpof%C3%A1k) martalócbandától "jogos zsákmány" keretében szerzett meg.
+Élő hajtómű és az őt "fogadó" űrhajójó neve is, amit a parti a [Hellfaces](https://github.com/Milky-Ways-Finest/milky/wiki/Szervezet:-Hellfaces,-a-pokolpof%C3%A1k) martalócbandától "jogos zsákmány" keretében szerzett meg.
 
 ---
 

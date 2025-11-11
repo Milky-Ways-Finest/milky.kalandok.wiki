@@ -13,6 +13,7 @@ Banánt esznek, bemennek a legközelebbi városba, bérelnek egy utánfutót és
 Útnak indulnak a fővárosba, mikor feltűnik mögöttük a randalírozó, full beállt [El Amigo](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-amigo).  
 A partival van Lexi és Afrodité is - az utóbbi robottestben. Most épp [Messandei](https://i.pinimg.com/originals/e0/08/cb/e008cb5f72b20f1f4bd5a48ac2519b97.jpg)nek néz ki 🙂
 
+---
 ## 1 nappal korábban a Penganon
 
 Nagy buli volt este: El Presidente új kitüntetést kapott, de igazából ez csak kifogás volt a rongyrázásra, valójában egy szuperkatona expo volt illiberálisabb államok és szervezetek különféle képviselőinek.  
@@ -35,17 +36,18 @@ Az est ceremónia mestere: Lui Padre (úgy néz ki mint idősebb Julio Iglesias)
     - Az Afterburner a hírhedt "Tesco gazdaságos alsópolcos" űrhajó a szektorban. 1 útra jó nagyjából.
 - 1 PMC vezető: [Krr'takh parancsnok](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Krr'takh-parancsnok), a kibersáska, akivel az első kalandok során már összerúgtuk a port és fel is robbant, de úgy tűnik túlélte. Most már full robot.
 
+---
 ## El Amigo kalandai 
 
 [El Amigo](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-amigo) közben elment vidékre. Kevés tiszta pillanatában már szabadulna innen, ezért elment a Kondor fennsíkra, ami a legmagasabban fekvő település és ahol egy radarállomás van. Betört (szó szerint) az épületbe és segélyhívást adott le az űrbe. Ezt Afrodité vette is (retcon). Kábé annyit értett belőle, mintha egy nagyon részeg ember a füledbe üvöltene valamit egy buliban.  
 Ez után El Amigo visszaindult a fővárosba, a nagy stresszre, benyomott némi "gyorsítót" - ez után akadtunk össze vele.
 
-
+---
 ## Az Expo
 
 - beszállt a parti nagyja El Amigóba, be a fővárosba
 - az expo elindult, jött a sok illiberális ország, birodalom sok képviselője fegyvert venni
-- sikerült bejutni a palota kertjébe, ahol az expo és a buli ment. A részleteket lásd az [előző kommentben](https://github.com/Milky-Ways-Finest/milky/issues/11#issuecomment-829955852).
+- sikerült bejutni a palota kertjébe, ahol az expo és a buli ment.
 - Az új szuper főattrakció: kiber-galateánok, a Hiero-fiú torfok féltékenykednek rájuk
 - közben a városban, a partitól külön mászkáló Afrodité (űrszexrobot testben és Lexi) észrevesz az utcán egy megkövült galateánt, akit gyorsan felszed a torf rendőrség és elfuvaroz egy elhagyatott bánya-szakadékba, ami tele ilyen halott galateánnal. Ez a lepra!
 - az expón [Krr'takh parancsnokba](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Krr'takh-parancsnok) botlanak, aki túlélte a partival való összecsapása során felrobbant űrhajóját is, most már full kibersáska lett. Összecsapnak vele és most már végleg kinyírják.
@@ -57,6 +59,7 @@ Ez után El Amigo visszaindult a fővárosba, a nagy stresszre, benyomott némi 
 - sikerült audenciát intézni El Presidentéhez. A kertből nyíló garázslejárón mennek le a föld alatti csarnokokba, amit (mint az egész kastélyt) még a humán tulajdonosa (Halusky-ház) épített anno.
 - oldalára dőlt, hiányos óriási humán szobor, interziás kőfalak
 
+---
 ## A katakombákban
 
 A katakombákban El Presidente humán szoborgyűjteményét lehetett látni. A bolygóról gyűjtötte őket össze.
@@ -70,17 +73,20 @@ Aztán elkísérték őket El Presidente szállására. El Presidente szállás�
 Szituáció a kaland végén:  
 Imperátor a bekattanás szélén, hogy támadja -e El Presidentét - compelelni kell.
 
+---
 ## A jó doktor
 
 Imperátor épp hogy ellenállt Royo kísértésének és még nem támadott.  
 Schmetterling boncolni kezdte a szupergalateánt és mutatta, hogy hiányzik a rubinszilánk. Feszült a helyzet, Ulfur nyomta a vakítást El Presidentének.
 
+---
 ## Kommander Generális végzete
 
 Kelin annyira rettegett Kommander Generális mögött, hogy a mester-harcművész észreveszi, hogy hirtelen hátulról, meglepetésből lefejezte, de úgy, hogy a mester meg sem mozdult, állt tovább halott kőszoborként, kiismerhetetlen tekintettel.
 
 Imperátor lerobbantotta Mario-álcáját, a robbanás feldöntötte Kommander Generálist, levágott feje Kelin kezében landolt, aki ettől megrémülve, üvöltve berohant a terembe - kezében a fejjel. Totál ledöbbenés, Ulfur felkapott egy kalapácsot és rávetette magát El Presidentére, aki súlyosan megsebesült, de hátában a kalapáccsal még bemenekült egy titkos járatba.
 
+---
 ## Harc, Schmetterling halála
 
 A két Hiero-fiú Ulfurt kezdte lőni, Kelin torf-mérget dobott a kaméleon torfra.
@@ -98,6 +104,7 @@ Szituáció a kaland végén:
 - A lakosztály ajtajában elvileg még állt egy csapat Killer Kommandós.
 - El Nino lent van egy szinttel lejjebb.
 
+---
 ## Menekülés
 
 A bezúduló kiber-galateánok felszólítják őket, hogy adják meg magukat.  
@@ -117,6 +124,7 @@ Kelin mögéjük kerülve egy tökéletes szúrással hátulról leszúrja a kö
 
 Ulfur érkezik hátulról gyorsvonatként egy nagy kőtörő kalapáccsal (heavy weapon) és pajjzsal - sarkában a kiber-galateánokkal. Ulfur a jobb oldali bizarrot (Vasalófej) támadja, aki hiába szólongatja a főnökét (Kelin leszúrta ugye).
 
+---
 ## Harc és barlang foglyokkal
 
 Ulfur elsöpri a két megmaradt bizarrót a kőtörő kalapácsával.  
@@ -132,10 +140,12 @@ Találnak egy humán birodalmi republikánus lázadó embert egy fajba vájt bö
 
 Kelin felfedez még egy börtönt, ahol Nexi, Afrodité és Arlin (a belsőépítész syle) raboskodnak. Kiszabadítják őket.
 
+---
 ## Foglyok szabadulnak
 
 Afrodité elmeséli hogy kapták el őket a titkos hullatemetőben és hozták ide a börtönbe Nexivel és Arlennel, majd megvizsgálja az ósdi számítógépet, amiben megtalálják Dr Pengan naplóját 1200 évvel ezelőttről.
 
+---
 ## Royo és Pengan
 
 A napló elején Dr Pengan (El Presidente) még tiszteletteljesen beszél benne Invictusról. Royót kutatta - akit/amit Invictustól kapott - és rájött annak hatalmára. A végére már a felemelkedés akadályát látta Invictusban és Royó segítségével akarta a vágyott hatalmat elérni.
@@ -144,6 +154,7 @@ Royótól egy furcsa személyes kisugárzást kapott, aminek hatására úgy tű
 
 A napló olvasás közben a republikánus fogoly szólal meg a hátuk mögött: elárulta őket és titkos ajtón beengedett 12 galateánt (pár kiber változattal).
 
+---
 ## El Presidente színre lép
 
 Lövöldözés, sikerül 2 rács leeresztésével egy negyed cikkelybe bezárni a támadókat.  
@@ -156,7 +167,7 @@ El Presidente mennydörögve üvölti:
 
 A füst eloszlott; Presidente visszamerült a ketrecben a lávába és feltöltődött. A földrengésektől rengeteg nagy kőtömb hullik a földre
 
-
+---
 ## Harc a barlangban
 
 Imperator gránátlövedékétől feldől a 4 kiber-galateán.  
@@ -168,6 +179,7 @@ Ulfur és Imperator nagyon megsorozzák El Presidentét, Ulfur hatalmasat ver r�
 
 Ekkor tűnik fel Puta Hiero a "fiaival", rengeteg torffal...
 
+---
 ## A végső harc
 
 El Presidente ismét leereszti magát a lávába, hogy feltöltődjön, Imperátor is beugrik, úszkál a lávában és próbálja megtalálni az elnököt.
@@ -177,21 +189,25 @@ Ulfur és Imperator a kőtörő kalapáccsal és lőfegyverekkel majdnem teljese
 Puta Hiero leállítja fiait, a kiber galateánokkal a hiero fiúk (torfok) harcolnak és kiszorítják őket a teremből. Az egész palotában harc alakul ki a két fél között.  
 Puta Hiero (és fiai) már nem támadja a partit, megegyezésre hajlik. Kilégzés átveszi a palota rendszereinek irányítását.
 
+---
 ## Az újjászületés
 
 A láva tó feletti ketrecben megtalálják Royo másik felét: ez csinálta a gyógyító/feltámasztó varázslatot El Presidentén.  
 Imperator leereszti magát a ketrecben és Royo segítségével újraépül, a fém csontváz kiég belőle és Royo is kiválik. Imperator lelkileg is megtisztul, nem érez bosszút. Újra Geoniboi lett.  
 Ám Royo meg nem teljes. A kiber galateánokból kiszedik a szilánkokat, amiket az ékkő magába olvaszt, de van meg pár kiborg, akik nincsenek a palotában.
 
+---
 ## Mario kiborgjai, DJ Storm
 
 [Mario](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Mario,-a-gengszter-delfin) a delfin gengszter (a Karavánból) is vett belőlük és most, hogy kitör a paláver a palotában, gyorsan lelép az űrhajójával. A parti szól Afroditének, aki felszáll és kilövi Márióék hajtóműveit az űrben. A parti bedokkol rá, harcolnak a 3 megvett kiber galateánnal. Kettőt legyőznek a harmadik nem más, mint DJ Storm, Imperator szerelme.  
 Csók, összeolvadnak, Royo szilánkja elhagyja a nő testét, így a DJ meg is hal. Gyorsan viszik a testét a lávatóhoz és Royo erejével feltámasztják. A terem ez után összeomlik.
 
+---
 ## A Pengan megváltója
 
 Geoniboi (ex-Imperator) és a parti kiszedi Mierdából, hol vannak a tömegsírok. Geoniboi mindenkit feltámaszt Royo erejével. Ez hetekig eltart, közben nagyszámú követője lesz, szakrális vezetővé lép elő.
 
+---
 ## Kié a hatalom?
 
 Végül a hatalom megosztása az alábbiak szerint alakul:  
@@ -199,11 +215,13 @@ Lengua Mierda marad a kancellár, Geoniboi pedig az örökös uralkodó (távoll
 
 Az ellenállók is örülnek, Geoniboi hosszan tárgyal a helyi oligarchákkal, hogy hagyják békén Mierdát, meg hogy aki teljhatalomra törne közülük, az nagyon megjárja.
 
+---
 ## A Konzorcium
 
 Megérkezik egy konzociumi űrhajó és bejelentkeznének nagy volumenü befektetésekkel 🙂  
 A parti/penganiak egy űrhajójukat lelövik, a többieket foglyul ejtik és megverik. A Konzorcium azonnal hadat üzen, odaküldi a Bloodwater zsoldoscsapatát. Mindenki befosik a Penganon, hívják a Humán Birodalmat mediálni.
 
+---
 ## A diplomata
 
 Megérkezik a Humán birodalom diplomatája, [Lord Gremulon](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Lord-Gremulon) az űrhajóján (Ulfur már találkozott vele korábban), némi fegyveres kísérettel és **Phinnel**, a humán kémnővel, akivel Ulfur beszélt az Expo alatt. A mesteri diplomatának sikerül elsimítani az ellentétet a Konzorcium és Pengan között, de nem ingyen.
@@ -220,6 +238,7 @@ A Konzorcium az alábbiak árán eltekint a konfliktustól:
 - telepíthessenek ide üdítőitalgyárat (OK, de csak azt!)
 - cserébe szponzorálják a piramis építését amit a harci tournamentre csinálnak. Nagy befektetés, de nagy reklám is.
 
+---
 ## Pengan: Szórakoztatóipar és biznisz
 
 A császári harcművészeti tournamentre a helyi oligarchák bejelentkeznek alvállalkozónak.  
@@ -229,10 +248,11 @@ A császári harcművészeti tournamentre a helyi oligarchák bejelentkeznek alv
 
 Próbálják erősíteni a turizmust, szivarok exportját most, hogy a fegyver export kiesett (?).
 
-### Pengan: hadsereg
+## Pengan: hadsereg
 
 Kommander Generális hihetetlen halála után az általa kiképzett mestergyilkos harcművészei is sajnos meghaltak a palotaforradalomban, így profi (🙂) kiképzőtisztek nélkül maradtak a pengáni katonai erők. A legenda szerint megmérgezték őket, mert szemtől szemben nem volt esélye senkinek ellenük (persze siman legyakták őket, de utána az őket megölő kiber galateánokat is, így ez sem derült ki). A birodalom ezért küld kiképző egységeket is.
 
+---
 ## Távozás előtt, a parti zsoldosai
 
 A parti indulni készül most, hogy sínre tették Pengan jövőjét.  
@@ -248,6 +268,7 @@ Afrodité fedélzeten vannak (a partin kívül):
 A csapat visszahívja a zsoldosaikat: Művésznő, Ronin, Overkill.  
 Mind a nafta szállítmányok nyomát követik, amik ugye titkos stash aszteroida helyeken voltak elrejtve, de Kelin felfedte a koordinátákat és ezért az alvilág kifosztotta és mindent elvittek. Ezt próbálják most lekövetni. Mindenki bejelentkezik, kivéve Ronint.
 
+---
 ## Sáskacsapda
 
 Az **Neutrínóörvény**, röviden csak **Örvény** nevű kalózhajó legénysége hívja hőseinket: elkapták Ronint, a parti libertárius sáskalény zsoldosát (jól meg is tépázták). Az Örvény kapitánya egy badass medúza aki egy recsegő hangszóróval beszél miközben elektromosan világít. A neve **Űrbél**. Az egyik embere egy tintahal, akinek a neve Vasseur Xellos a **Csápos**.
@@ -256,12 +277,14 @@ Megy a fenyegetőzés, végül váltságdíjként még egy nagy adag [naftát](h
 
 Út közben fel lehet venni Overkillt és a Művésznőt. Fel kell venni Bifffet is hogy csináljon Pöceolajat és azt adják el a kalózoknak - Roninért cserébe.
 
+---
 ## El Amigo rehabilitálása
 
 [El Amigót](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kiszerelik a monster truck koncertbusz testből és Afrodité hajótestéhez rögzítik. Az üzemanyagot kiszivattyúzák belőle, hogy nehogy a hipertérben indítsa be magát kelekótyaságában. Afrodité szerint el kell vinni a faj egy öreg bölcséhez, aki talán tud segíteni a mára mentális ronccsá vált hajtóművön. Ismer ilyet, de nem tudja, hogy most hol lehet.
 
 A parti könnyes búcsú keretében - és egy utolsó nagy buli után - elhagyja a Pengánt. Afrodité belép a hipertérbe.
 
+---
 ## Régi ismerős
 
 Egyszer csak [Geid Baul](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Geid-Baul) (nővé operálva) jelenik meg az űrhajó kijelzőin. Gúnyosan beszámol róla, hogy hamisított naftát terjesztett, amire nyomkövetőt tett, hogy a parti zsoldosai ráakadjanak és csapdába sétáljanak. Így kaptak el Ronint is az **Örvény** kalózai.
@@ -269,3 +292,5 @@ Egyszer csak [Geid Baul](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Ge
 “Örökre az űr sötétjében fogtok sodródni, hahahaha!” - kacagja Geid Baul, majd minden rendszer és fény lekapcsol a hajón....
 
 **Kaland vége.** Ki tudja mi lesz ezután...!
+
+---
