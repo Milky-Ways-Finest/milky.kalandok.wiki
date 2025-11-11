@@ -1,1 +1,36 @@
-Welcome to the milky.kalandok wiki!
+# Kalandjaink a Milky Way világán
+
+
+Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Ways-Finest/milky/wiki).
+
+---
+
+[A parti erőforrásai](eroforrasok)
+
+---
+
+[01. Bálnaürülék begyűjtése](01_balnaurulek_begyujtese.md)
+
+[02. Fuzzballs zenekar elhozása a Humm bolygóról](02_fuzzballs_humm.md)
+
+[03. Krr'takh parancsnok](03_krrtakh_parancsnok.md)
+
+[04. Szuperüzemanyag rablás](04_szuperuzemanyag_rablas.md)
+
+[05. Androméda galaxis eltűnése](05_andromedia_galaxis_eltunese.md)
+
+[06. A Szépség vége III. megtalálása](06_szepseg_vege_3_megtalalasa.md)
+
+[07. Bifff megtalálása](07_bifff_megtalalasa.md)
+
+[08. Afrodité felszerelése a Hátsó Szándékkal](08_afrodite_felszerelese_a_hatso_szandekkal.md)
+
+[09. Rajtaütés Elior Klosto hajóján a Mihi Caruson](09_rajtautes_mihi_caruson.md)
+
+[10. Elior Klosto pallazzója a Puer bolygón](10_puer_elior_klosto_palazzo.md)
+
+[11. Titkos laboratórium a Fulgetta bolygón](11_laboratorium_fulgetta_bolygon.md)
+
+[12. Bosszú Penganon](12_bosszu_penganon.md)
+
+---
