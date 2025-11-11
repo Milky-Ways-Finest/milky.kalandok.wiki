@@ -12,8 +12,8 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 ---
 ## Adatlapok
 
-- [A parti erőforrásai](data.eroforrasok.md)
-- [Afrodité fedélzetén](data.afrodite.fedelzeten.md)
+- [A parti erőforrásai](data.eroforrasok)
+- [Afrodité fedélzetén](data.afrodite.fedelzeten)
 
 ---
 ## Nem Játékos Karakterek
@@ -60,6 +60,6 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 ---
 ## NEXT
 
-[Nyitott témák következő kalandokra](data.next.md)
+[Nyitott témák következő kalandokra](data.next)
 
 ---
