@@ -6,7 +6,6 @@ Zrbiz a [Csillagpor Élménypark űrállomás](https://github.com/Milky-Ways-Fin
 **??? Mi történt pontosan ???**
 
 El kellett rejteni a macikat ???  
-Imperator megdugta az egyik kis macit már Afrodité fedélzetén hazafelé...
+Imperator megszxualizálta az egyik kis macit már Afrodité fedélzetén hazafelé...
 
-**_((( Szerkeszteni ezt a kommentet, ha megvan, mi történt )))_**
 ⭕TODO⭕
