@@ -1,21 +1,33 @@
 # Kalandjaink a Milky Way világán
 
-
 Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Ways-Finest/milky/wiki).
 
 ---
-## Játékos karakterek
+## Játékos Karakterek
 
-[Imperator Rex](jk.imperator.rex)
-
-[Kelin Broslowski](jk.kelin.broslowski)
-
-[Ulfur](jk.ulfur)
+- [Imperator Rex](jk.imperator.rex)
+- [Kelin Broslowski](jk.kelin.broslowski)
+- [Ulfur](jk.ulfur)
 
 ---
 ## Adatlapok
 
 [A parti erőforrásai](eroforrasok)
+
+---
+## Nem Játékos Karakterek
+
+- [Afrodité](njk.afrodite) az élő hajtómű és űrhajó
+- [Kilégzés](njk.kilegzes) a hacker gombatelep
+- [Overkill](njk.overkill) a cuki mesterlövészcsaj
+- [Művésznő](njk.muveszno) az alakváltó beszivárgó
+- [Nexi](njk.nexi) syle popsztár énekesnő a Puer bolygóról
+- [Rho'Nin](njk.rhonin) a libertáriánus sáskalény
+
+#### Távolabbi NJK
+
+- [Chedar Broslowksi](njk.chedar.broslowski)
+- Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
 
 ---
 ## Hogyvolt
