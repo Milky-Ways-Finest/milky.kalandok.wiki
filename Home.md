@@ -4,10 +4,21 @@
 Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Ways-Finest/milky/wiki).
 
 ---
+## Játékos karakterek
+
+[Imperator Rex](jk.imperator.rex)
+
+[Kelin Broslowski](jk.kelin.broslowski)
+
+[Ulfur](jk.ulfur)
+
+---
+## Adatlapok
 
 [A parti erőforrásai](eroforrasok)
 
 ---
+## Hogyvolt
 
 [01. Bálnaürülék begyűjtése](01_balnaurulek_begyujtese)
 
@@ -34,6 +45,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 [12. Bosszú Penganon](12_bosszu_penganon)
 
 ---
+## NEXT
 
 [Nyitott témák következő kalandokra](next)
 
