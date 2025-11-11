@@ -34,3 +34,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 [12. Bosszú Penganon](12_bosszu_penganon)
 
 ---
+
+[Nyitott témák következő kalandokra](next.md)
+
+---
