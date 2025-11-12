@@ -67,7 +67,8 @@ Refresh: 6
 ## Felszerelés
 
 - Rohamosztagos szkafander
-- xx
+- Automata sörétes karabély, egykezes
+- Motoros lánckard, ipari gyémánt fogakkal
 
 ---
 ## Megjelenés, faj
