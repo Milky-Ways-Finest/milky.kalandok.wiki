@@ -92,7 +92,6 @@ TODO besorolni kalandot:
 
 ### NJK adatlap nekik
 
-- DJ Storm
 - Kintaro (macskalény harcos Klosto hajóján)
 - Zator a kaméleon torf tiszt
 
