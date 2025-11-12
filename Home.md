@@ -40,7 +40,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 - Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
 
 ---
-## Hogyvolt
+## Kalandok Hogyvolt oldalai
 
 [01. Bálnaürülék begyűjtése](01_balnaurulek_begyujtese)
 
