@@ -66,6 +66,11 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 
 [12. Bosszú Penganon](12_bosszu_penganon)
 
+
+TODO besorolni kalandot:
+- Astaala biznisz, Torf űrhajóra besunnyogás. Torf holdbázis, művésznő beszivárgott.
+
+
 ---
 ## NEXT
 
