@@ -13,7 +13,6 @@
 ---
 ## ⚜️ Stats - Faith Accelerated
 
-Refresh: 5 (aktuális: 6)
 
 ## Approaches
 
@@ -26,7 +25,6 @@ Refresh: 5 (aktuális: 6)
 
 SKILLS:
 
-
 ## Stunts
 
 - Harci üvöltés:  +2 Force Attack
@@ -37,28 +35,28 @@ SKILLS:
 ---
 ### ⚜️ Stats - Faith Core + háziszabályok
 
-Refresh: 5
+Refresh: 8
 
 ### Physical
-- Fight: xx
-- Move: xx
-- Physique: xx
+- Fight: 4
+- Move: 2
+- Physique: 3
 - Pilot: xx
-- Shoot/Perception: xx
-- Stealth: xx
+- Shoot/Perception: 3
+- Stealth: 2
 
 ### Mental
 - Intellect: xx
-- Investigate: xx
-- Streetwise: xx
+- Investigate: 1
+- Streetwise: 2
 - Technology: xx
-- Will :xx
+- Will :1
 
 ### Social
-- Charisma: xx
-- Intimidation: xx
+- Charisma: 1
+- Intimidation: 1
 - Manipulation: xx
-- Resources: xx
+- Resources: 2
 
 ### Stunts (3)
 - xx
@@ -68,7 +66,7 @@ Refresh: 5
 ---
 ## Felszerelés
 
-- xx
+- Rohamosztagos szkafander
 - xx
 
 ---
