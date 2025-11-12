@@ -44,6 +44,8 @@ Refresh: 5
 
 ## Stunts
 
-- Hátsó szándék: behatolókapszula (alkalmanként egyszer használható)
+- [Hátsó szándék](https://github.com/Milky-Ways-Finest/milky/wiki/Item:-H%C3%A1ts%C3%B3-sz%C3%A1nd%C3%A9k): behatolókapszula (alkalmanként egyszer használható)
 - Transzponder-hamisító berendezés (alkalmanként egyszer más hajónak tudjak kiadni magát)
 - Lopakodó üzemmód (+2 Stealth - Overcome actionre mikor át kell jutni egy aktívan megfigyelt területen egy bolygó vonzáskörzetében, pl. blokádon)
+
+---
