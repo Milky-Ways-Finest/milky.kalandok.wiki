@@ -59,7 +59,7 @@ Refresh: 6
 - Resources: 2
 
 ### Stunts (3)
-- zéró G harc
+- zéró G harci képzés
 - xx
 
 
