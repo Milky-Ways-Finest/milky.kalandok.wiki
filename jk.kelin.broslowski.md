@@ -16,6 +16,10 @@
 
 Refresh: 7
 
+4: 1db
+3: 2db
+2: 3db
+1: 4db
 ### Physical
 
 - Fight: 3
@@ -30,7 +34,7 @@ Refresh: 7
 - Intellect: 0
 - Investigate: 1
 - Streetwise: 2
-- Technology: 0
+- Technology: 1
 - Will: 0
 
 ### Social
@@ -38,7 +42,7 @@ Refresh: 7
 - Charisma: 1
 - Intimidation: 0
 - Manipulation: 0
-- Resources: 0
+- Resources: 2
 
 ### Stunts (3)
 
