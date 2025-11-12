@@ -42,7 +42,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 ---
 ## Kalandok Hogyvolt oldalai
 
-[01. Bálnaürülék begyűjtése](01_balnaurulek_begyujtese)
+[01. Bálnaturha begyűjtése](01_balnaturha_begyujtese.md)
 
 [02. Fuzzballs zenekar elhozása a Humm bolygóról](02_fuzzballs_humm)
 
