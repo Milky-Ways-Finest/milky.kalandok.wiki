@@ -16,6 +16,15 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 - [Afrodité fedélzetén](data.afrodite.fedelzeten)
 
 ---
+## Szabályok
+
+- [Fari Fate app](https://fari.app)
+- [Fate Dice](https://matita.github.io/fatedice/)
+- [Fate Stunts](rule_fate_stunts.md)
+- [Márk ideiglenes rendszere](rule_mark_rendszere)
+
+
+---
 ## Nem Játékos Karakterek
 
 - [Afrodité](njk.afrodite) az élő hajtómű és űrhajó
@@ -25,7 +34,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 - [Nexi](njk.nexi) syle popsztár énekesnő a Puer bolygóról
 - [Rho'Nin](njk.rhonin) a libertáriánus sáskalény
 
-#### Távolabbi NJK
+#### Ritka NJK
 
 - [Chedar Broslowksi](njk.chedar.broslowski)
 - Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
