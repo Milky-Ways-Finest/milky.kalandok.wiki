@@ -20,7 +20,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 
 - [Fari Fate app](https://fari.app)
 - [Fate Dice](https://matita.github.io/fatedice/)
-- [Fate Stunts](rule_fate_stunts.md)
+- [Fate Stunts](rule_fate_stunts)
 - [Márk ideiglenes rendszere](rule_mark_rendszere)
 
 
@@ -42,7 +42,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 ---
 ## Kalandok Hogyvolt oldalai
 
-[01. Bálnaturha begyűjtése](01_balnaturha_begyujtese.md)
+[01. Bálnaturha begyűjtése](01_balnaturha_begyujtese)
 
 [02. Fuzzballs zenekar elhozása a Humm bolygóról](02_fuzzballs_humm)
 
