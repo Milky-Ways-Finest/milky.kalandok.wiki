@@ -9,16 +9,13 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 - [Kelin Broslowski](jk.kelin.broslowski)
 - [Ulfur](jk.ulfur)
 
----
 ## Adatlapok
 
 - [A parti erőforrásai](data.eroforrasok)
 - [Afrodité fedélzetén](data.afrodite.fedelzeten)
 
----
 ## ⚜️ [Fate core + háziszabályok](https://github.com/Milky-Ways-Finest/milky/wiki/%5BStat%5D-Szab%C3%A1lyok) ⚜️
 
----
 ## Rule resources
 
 - [Fari Fate app](https://fari.app)
@@ -26,7 +23,6 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 - [Fate Stunts](rule_fate_stunts)
 - [Márk ideiglenes rendszere](rule_mark_rendszere)
 
----
 ## Nem Játékos Karakterek
 
 - [Afrodité](njk.afrodite) az élő hajtómű és űrhajó
