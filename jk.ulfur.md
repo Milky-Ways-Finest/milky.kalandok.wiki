@@ -4,11 +4,11 @@
 
 ## Aspects
 
-- High Concept: Zsoldos, csempész, hadúr (ember viking/gypsy)
-- Trouble: kiskirályság fenntartása
-- Dicső harcos
-- Műkincsek iránti "rajongás"
-- Alvilági kapcsolatok
+- High Concept: Nagyravágyó űrviking (zsoldos, csempész, hadúr ember viking/gypsy)
+- Trouble: Műkincsek iránti "rajongás"
+- Megszállott harcos (vallási?)
+- Alvilági kapcsolatok (Mario és azt Afterburner?)
+- Kiskirályság fenntartása küzdelmes
 
 ---
 ## ⚜️ Stats - Faith Accelerated
@@ -23,6 +23,9 @@ Refresh: 5 (aktuális: 6)
 - Forceful: +6
 - Quick: +5
 - Sneaky: +1
+
+SKILLS:
+
 
 ## Stunts
 
