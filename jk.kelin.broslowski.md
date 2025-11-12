@@ -11,11 +11,15 @@
   - TODO: milyen iskola. Akik a bioware-t csinálták?
 - Könnyűtestű, halk mozgású, de sebezhető
 
+## Consequence
+
+- megsérült a szkafanderem
+
 ---
 ### ⚜️ Stats - Faith Core + háziszabályok
 
 ```
-Refresh: 6
+Refresh: 6, 5
 ```
 
 ### Physical

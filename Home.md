@@ -83,6 +83,8 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 +1 Skill pont
 +1 Refresh
 
+[13. Geid Baud bosszúja](13_geid_baul_bosszuja)
+
 
 TODO besorolni kalandot:
 - Astaala biznisz, Torf űrhajóra besunnyogás. Torf holdbázis, művésznő beszivárgott.
