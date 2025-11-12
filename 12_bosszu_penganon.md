@@ -286,7 +286,7 @@ A parti könnyes búcsú keretében - és egy utolsó nagy buli után - elhagyja
 ---
 ## Régi ismerős
 
-Egyszer csak [Geid Baul](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Geid-Baul) (nővé operálva) jelenik meg az űrhajó kijelzőin. Gúnyosan beszámol róla, hogy hamisított naftát terjesztett, amire nyomkövetőt tett, hogy a parti zsoldosai ráakadjanak és csapdába sétáljanak. Így kaptak el Ronint is az **Örvény** kalózai.
+Egyszer csak [Geid Baul](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Geid-Baul) (nővé operálva) jelenik meg az űrhajó kijelzőin. Gúnyosan beszámol róla, hogy a nafta lerakatokra nyomkövetőt tett, hogy a parti zsoldosai ráakadjanak és csapdába sétáljanak. Így kaptak el Ronint is az **Örvény** kalózai.
 
 “Örökre az űr sötétjében fogtok sodródni, hahahaha!” - kacagja Geid Baul, majd minden rendszer és fény lekapcsol a hajón....
 
