@@ -15,7 +15,7 @@
 ### ⚜️ Stats - Faith Core + háziszabályok
 
 ```
-Refresh: 7
+Refresh: 6
 ```
 
 ### Physical
@@ -32,11 +32,11 @@ Refresh: 7
 ### Mental
 
 ```
-0: Intellect
+1: Intellect
 1: Investigate
 2: Streetwise
-1: Technology
-0: Will
+2: Technology
+1: Will
 ```
 
 ### Social
@@ -44,8 +44,8 @@ Refresh: 7
 ```
 1: Charisma
 0: Intimidation
-Manipulation: 0
-Resources: 2
+0: Manipulation
+2: Resources
 ```
 
 ### Stunts (3)
