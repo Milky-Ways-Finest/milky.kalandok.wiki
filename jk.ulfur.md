@@ -59,7 +59,7 @@ Refresh: 6
 - Resources: 2
 
 ### Stunts (3)
-- xx
+- zéró G harc
 - xx
 
 
