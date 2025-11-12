@@ -21,7 +21,7 @@ Refresh: 6
 ### Physical
 
 ```
-3: Fight
+2: Fight
 4: Move
 1: Physique
 0: Pilot
@@ -32,9 +32,9 @@ Refresh: 6
 ### Mental
 
 ```
-1: Intellect
+0: Intellect
 1: Investigate
-2: Streetwise
+1: Streetwise
 2: Technology
 1: Will
 ```
