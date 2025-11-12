@@ -72,3 +72,12 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 [Nyitott témák következő kalandokra](data.next)
 
 ---
+## TODO
+
+### NJK adatlap nekik
+
+- DJ Storm
+- Kintaro (macskalény harcos Klosto hajóján)
+- Zator a kaméleon torf tiszt
+
+---

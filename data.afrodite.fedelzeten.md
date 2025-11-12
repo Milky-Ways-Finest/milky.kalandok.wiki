@@ -2,7 +2,7 @@
 
 - [Kilégzés](njk.kilegzes)
 - Afrodité űrjapán szexrobot-teste
-- Arlin a syle belsőépítész nő
+- [Arlin](njk.arlin.md) a syle belsőépítész nő
 - [Nexi](njk.nexi)
 - DJ Storm
 - Zator a kaméleon torf tiszt
