@@ -47,6 +47,17 @@ Lejutnak, kipucolják a liftaknát. Lenn egy nagy csapatszállító 6 kerekű, e
 Egy nagy fadoboz, benne Shin Leiko tökéletesen mumifikált holtteste és egyedi Pensáról származó növények.  
 Kelin elégeti a holttestet, felveszi videóra is. Mindent felvisznek a csapatszállító segítségével és bepakolnak Arfoditére. Bifff is megérkezik, a maradékot bepakolják a teherűrhajóra.
 
+## Loot
+
+- 2 konténer nafta
+- Quadok
+- Mérgek
+- 3 konténer:
+    - Illegál fegyverek, max a Trapeziumban használható
+    - Fegyverek személyes használatra
+    - Syle szkafanderek
+- Néhány növényi szár (csápos, harcos növény)
+
 ## Imperator és Royo
 
 Kiérnek az űrbe, át a tripla aszteroida gyűrűn. A pilóta nagyon büszke magára, kap fizetésemelést.  
