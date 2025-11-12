@@ -49,6 +49,7 @@ Refresh: 5
 - Investigate: xx
 - Streetwise: xx
 - Technology: xx
+- Will :xx
 
 ### Social
 - Charisma: xx
