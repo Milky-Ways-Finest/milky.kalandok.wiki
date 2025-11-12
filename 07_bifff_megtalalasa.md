@@ -12,6 +12,4 @@ Bifff űrhajóján megtalálták Imperator hibernált testét. Kiolvasztották, 
 
 Bifff hajóján több raklapnyi alakváltó szexrobotot találtak.
 
-Bifffet slaggal lefürdették, majd foglyul estették, mert ő az utolsó naftahamisító és ezt a csapat szeretné kihasználni.
-
----
+Bifffet slaggal lefürdették, majd foglyul ejtették, mert ő az utolsó naftahamisító és ezt a csapat szeretné kihasználni.

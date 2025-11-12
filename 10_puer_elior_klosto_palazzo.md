@@ -51,5 +51,3 @@ Bifffet kiengedték a fogdából, ő fogja vezetni a szállítóűrhajót, amibe
 
 - [Arlin](njk.arlin): belsőépítész syle nő
 - [Nexi](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Nexi): legendás syle énekesnő. Az esti nagy partin Imperator összeadta őket Kelinnel. Nexinek nagyon jó hangja van, de nem túl okos, viszont kedves. Nagyon szeretne fellépni a **FŰRÉSZOVÍZIÓ** zenei fesztiválon.
-
----

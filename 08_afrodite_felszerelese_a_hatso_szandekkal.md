@@ -67,5 +67,3 @@ Ez után Imperator is összeérintette a köveket, ő a Pengan Lelkébe szállt 
 Ulfur is alászállt, ő Sio-val alkudozott. Felkutatjuk mind a 9 (nem 8!) kőből a maradék 7-et és cserébe Ulfur királyságának minden álma valóra válik.
 
 Kelin miután felébredt, megtudta, hogy milyen alkuk köttettek és ő is visszament alkudozni, sikerült kidumálnia, hogy ő is a kő keresésében segít, nem kell az 1/6 életét feláldoznia.
-
----

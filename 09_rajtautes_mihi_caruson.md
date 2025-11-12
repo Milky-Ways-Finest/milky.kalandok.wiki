@@ -51,5 +51,3 @@ Legyakták a ninjákat, egy részük elmenekült, egy részük fogoly lett. Sike
 
 [Hurvis Ulenor](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Hurvis-Ulenor)-t az egyik tisztet tették meg az új kapitánynak és ő hűséget esküdött Ulfur "birodalmának".  
 Elior Klosto-t megborotválták (ez hatalmas szégyen) és kilőtték a Pensára egy mentőkabinban egy vallásos kolostorhoz.
-
----
