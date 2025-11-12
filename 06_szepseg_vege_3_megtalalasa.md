@@ -1,6 +1,6 @@
 # A Szépség vége III. megtalálása
 
-[Ulfur](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/pc/Ulfur.md) klánfőnöke megbízta a csapatot, hogy szerezzenek vissza egy értékes műtárgyat.
+[Ulfur](jk.ulfur) klánfőnöke megbízta a csapatot, hogy szerezzenek vissza egy értékes műtárgyat.
 
 A [Triplicat](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Triplicat-bolyg%C3%B3) nevű uniós brutalista bolygón tartott Művészeti Expón próbálta megszerezni a parti.  
 Az előkészületekben segítségükre volt [Lian Bastul](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Lian-Bastul) magánzó hírszerzőnő. Összejöttek Kelinnel - később kiderült, hogy évekig Kelin apjának szeretője is volt. A nő nem tud a rokoni szálról.

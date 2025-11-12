@@ -13,7 +13,7 @@
 
 ### Járművek
 
-* [Afrodité](njk.afrodite.md) az élő hajtómű és űrhajó
+* [Afrodité](njk.afrodite) az élő hajtómű és űrhajó
 * [Hátsó Szándék](https://github.com/Milky-Ways-Finest/milky/wiki/Item:-H%C3%A1ts%C3%B3-sz%C3%A1nd%C3%A9k) behatolóegység
 * [Fekete Ánusz](https://github.com/Milky-Ways-Finest/milky/wiki/J%C3%A1rm%C5%B1:-Fekete-%C3%81nusz) ex-kalóz űrhajó
 
@@ -28,4 +28,4 @@
 * [Astaala](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Astaala-az-%C5%B1rcsiga) az űrcsiga
 * [Bexter Pandora](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Bexter-Pandora) a mestertolvaj
 * [Stekina Danmore](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Stekina-Danmore) a [Tenebra Station](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője
-* [Bifff](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Bifff) a naftahamisító. Jelenleg fogságban [Afrodité](njk.afrodite.md) fedélzetén.
+* [Bifff](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Bifff) a naftahamisító. Jelenleg fogságban [Afrodité](njk.afrodite) fedélzetén.

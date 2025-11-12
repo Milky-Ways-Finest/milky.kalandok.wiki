@@ -1,7 +1,6 @@
 # Kelin Broslowski
 
-"Kelin a [syle](./wiki/Faj:-Syle)".\
-A mestertolvaj macskalény.
+"Kelin a [syle](./wiki/Faj:-Syle)". A mestertolvaj macskalény.
 
 ## Aspects
 

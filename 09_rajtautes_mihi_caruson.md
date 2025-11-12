@@ -2,7 +2,7 @@
 
 ## Háttér
 
-Kelin apja, [Cheadr Broslowski](njk.chedar.broslowski.md), fia vállalhatatlan esküvői botránya után [Elior Klosto](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Elior-Klosto) syle maffiozó adósa lett. Kelin az esküvő előtt ugye ellopta Elior Klosto anyjának hamvait és ékszereket.
+Kelin apja, [Cheadr Broslowski](njk.chedar.broslowski), fia vállalhatatlan esküvői botránya után [Elior Klosto](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Elior-Klosto) syle maffiozó adósa lett. Kelin az esküvő előtt ugye ellopta Elior Klosto anyjának hamvait és ékszereket.
 
 Klosto Kelin apját bízta meg hogy licitáljon és szerezze meg a "Szépség vége III." műkincset az Unió művészeti Expóján, amit [Bexter Pandora](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Bexter-Pandora) titkos licitáláson árúba bocsájtott.
 
@@ -13,7 +13,7 @@ Kelinék is meg akarták szerezni a műkincset, de nem akarták, hogy Kelin apja
 A terv: út közben elfoglalják Klosto hajóját, zavarva a kommunikációt és trójai falóként bejutnak vele a maffiózó birtokára és leszámolnak vele - így felszabadítva Kelin apját.
 
 ---
-## [Afrodité](njk.afrodite.md) eredete
+## [Afrodité](njk.afrodite) eredete
 
 Kelin beszélt Afroditével hogy mit érzett mikor az ékköveket összeérintették. Azt mondta, hogy valami nagyon furcsa (talán jó) dolgot érzett, amihez foghatóra nem is emlékszik.
 
