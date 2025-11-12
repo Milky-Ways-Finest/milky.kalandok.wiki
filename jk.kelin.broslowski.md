@@ -42,9 +42,21 @@ Refresh: 7
 
 ### Stunts (3)
 
+- Mikor mérgezést végzek, akkor "create advantage" jön létre és arra kapok `+1` invokációt
 - Meglepetésnél `+2` attack fizikai támadás esetén (Stealth)
-- Méregfiola dobálás harc közben (create advantage) (Move)
-- Kalandonként 1x egy ismeretlen szimpatikusnak talál (Charisma?)
+- Kalandonként `1x` egy ismeretlen mellékszereplő szimpatikusnak talál
+
+
+TODO: beírni
+- "Támadásomat arra használom, hogy megmérgezzen ellenfelemet." 1 sima cselekedet.
+- Méregnek van aspektusa. Pl. Lassú mozgás, Bódulat
+
+---
+## Mérgek
+
+- Pókméreg
+  - aspektus: bénítás
+  - megszűntetése: ????
 
 ---
 ## Felszerelés

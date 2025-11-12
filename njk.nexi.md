@@ -4,7 +4,7 @@ Legendás [syle](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Syle) éne
 
 [Elior Klosto](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Elior-Klosto) syle maffiózó felesége volt, míg a parti el nem foglalta annak [palazzóját](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Klosto-palazzo).
 
-[Kelin](jk.kelin.broslowski), akinek Nexi tinikori bálványa volt számos kalandot ígért az énekesnőnek, amennyiben velük tart. A palazzó kirablása utáni távozás előestéjén tartott bulin [Imperator](jk.imperator.rex) összeadta a szerelmeseket :) Másnap együtt hagyták el a Puert [Afrodité](njk.afrodite) fedélzetén.
+[Kelin](jk.kelin.broslowski), akinek Nexi tinikori bálványa volt számos kalandot ígért az énekesnőnek, amennyiben velük tart. A palazzó kirablása utáni távozás előestéjén tartott bulin [Imperator](jk.geoniboi.md) összeadta a szerelmeseket :) Másnap együtt hagyták el a Puert [Afrodité](njk.afrodite) fedélzetén.
 
 Nexinek nagyon jó hangja van, de nem túl okos, viszont kedves. Nagyon szeretne fellépni a FŰRÉSZOVÍZIÓ zenei fesztiválon.
 
