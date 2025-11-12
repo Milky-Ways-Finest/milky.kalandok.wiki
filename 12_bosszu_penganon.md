@@ -4,21 +4,19 @@ Imperator (és Royo) szerint El Presidentének meg kell halnia...
 
 Imperator megígérte Royónak, hogy Verával (kedvenc fegyvere) fejezi le El Presidentét.
 
+Afrodité fedélzetén van egy pengáni műkincs - természetesen az Elior Klostotól szerzett magángyűjteményből. Ez pedig nem más, mint a legendás pengáni előadóművész, "Lui a trombitás" színaranyból készített hangszere.
 
-Afrodité fedélzetén van egy pengáni műkincs - természetesen az Elior Klostotól szerzett magángyűjteményből.  
-Ez pedig nem más, mint a legendás pengáni előadóművész, "Lui a trombitás" színaranyból készített hangszere.
-
-Leszállás a bolygón, Imperator elsunyulja, hogy elhagyta a Pengant. Inkognitóban közlekedik.  
-Banánt esznek, bemennek a legközelebbi városba, bérelnek egy utánfutót és egy dzsippet.  
-Útnak indulnak a fővárosba, mikor feltűnik mögöttük a randalírozó, full beállt [El Amigo](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-amigo).  
-A partival van Lexi és Afrodité is - az utóbbi robottestben. Most épp [Messandei](https://i.pinimg.com/originals/e0/08/cb/e008cb5f72b20f1f4bd5a48ac2519b97.jpg)nek néz ki 🙂
+- Leszállás a [Pengan bolygón](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan), Imperator elsunyulja a tényt, hogy anno elhagyta a Pengant. Inkognitóban közlekedik.
+- Banánt esznek, bemennek a legközelebbi városba, bérelnek egy utánfutót és egy dzsippet.  
+- Útnak indulnak a fővárosba, mikor feltűnik mögöttük a randalírozó, full beállt [El Amigo](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-amigo).  
+- A partival van Lexi és Afrodité is - az utóbbi robottestben. Most épp [Messandei](https://i.pinimg.com/originals/e0/08/cb/e008cb5f72b20f1f4bd5a48ac2519b97.jpg)nek néz ki 🙂
 
 ---
 ## 1 nappal korábban a Penganon
 
-Nagy buli volt este: El Presidente új kitüntetést kapott, de igazából ez csak kifogás volt a rongyrázásra, valójában egy szuperkatona expo volt illiberálisabb államok és szervezetek különféle képviselőinek.  
-Doktor Schmetterling új, galateán(!) szuperkatonáit mutatták be, hogy aztán az érdeklődőkkel vásárlásokról beszélgessenek a következő napokban.  
-Az est ceremónia mestere: Lui Padre (úgy néz ki mint idősebb Julio Iglesias)
+Nagy buli volt este: [El Presidente](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) új kitüntetést kapott, de igazából ez csak kifogás volt a rongyrázásra, valójában egy szuperkatona expo volt illiberálisabb államok és szervezetek különféle képviselőinek.
+
+[Doktor Schmetterling](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#doktor-schmetterling) új, galateán(!) szuperkatonáit mutatták be, hogy aztán az érdeklődőkkel vásárlásokról beszélgessenek a következő napokban. Az est ceremónia mestere: Lui Padre (úgy néz ki mint idősebb Julio Iglesias)
 
 - főpapi rangja van a pengani udvarban
 - énekel és vezeti az estét. Mellkasánál kibuggyanó habos fehér sál díszíti flitteres énekes ruháját
@@ -39,7 +37,8 @@ Az est ceremónia mestere: Lui Padre (úgy néz ki mint idősebb Julio Iglesias)
 ---
 ## El Amigo kalandai 
 
-[El Amigo](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-amigo) közben elment vidékre. Kevés tiszta pillanatában már szabadulna innen, ezért elment a Kondor fennsíkra, ami a legmagasabban fekvő település és ahol egy radarállomás van. Betört (szó szerint) az épületbe és segélyhívást adott le az űrbe. Ezt Afrodité vette is (retcon). Kábé annyit értett belőle, mintha egy nagyon részeg ember a füledbe üvöltene valamit egy buliban.  
+[El Amigo](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan#el-amigo) közben elment vidékre. Kevés tiszta pillanatában már szabadulna innen, ezért elment a Kondor fennsíkra, ami a legmagasabban fekvő település és ahol egy radarállomás van. Betört (szó szerint) az épületbe és segélyhívást adott le az űrbe. Ezt Afrodité vette is (retcon). Kábé annyit értett belőle, mintha egy nagyon részeg ember a füledbe üvöltene valamit egy buliban.
+
 Ez után El Amigo visszaindult a fővárosba, a nagy stresszre, benyomott némi "gyorsítót" - ez után akadtunk össze vele.
 
 ---

@@ -1,6 +1,8 @@
-# Szuperüzemanyag rablás a [Gyémánthíd űrállomásról](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Gy%C3%A9m%C3%A1nth%C3%ADd)
+# Szuperüzemanyag rablás a Gyémánthíd űrállomásról
 
 ⭕ TODO ⭕
+
+Helyszín: [Gyémánthíd űrállomás](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Gy%C3%A9m%C3%A1nth%C3%ADd)
 
 ---
 Az alábbiak a parti kalandja után nyilvánosságra kerülő hírek összegzése:

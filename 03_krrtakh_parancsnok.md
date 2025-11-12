@@ -1,5 +1,5 @@
-# [Krr'takh parancsnok](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Krr'takh-parancsnok)
+# Krr'takh parancsnok
 
-Összecsapás Krr'takh parancsnokkal és inszektoidjaival.
+Összecsapás [Krr'takh parancsnokkal](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Krr'takh-parancsnok) és inszektoidjaival.
 
 ⭕TODO⭕

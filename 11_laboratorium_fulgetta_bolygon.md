@@ -5,32 +5,33 @@ Elior Klosto hajójának volt pilótáját viszi magával a parti a Fulgettára,
 ## Nehéz bejutás
 
 Lángszóróval, lángvágóval, plusz Imperator erejével felfeszítették a bázis ajtaját. Gombakacsok próbálták őket benőni, de lelángszórózták őket. Bejutottak a központi terembe, majd a 4 teremből 2-t kifosztottak.  
-Kelin szerzett pár idegmérges fiolát és egy menő hi-tech páncélt. Ulfur 10'000 FŰRÉSZÓT.
+Kelin szerzett pár idegmérges fiolát és egy menő hi-tech páncélt. Ulfur `10'000` FŰRÉSZÓT.
 
 ## Foglyok
 
 A folyósó végén nagy kapu csapdás retesszel. Bejutottak, foglyul ejtett pensai/fulgettai syle-ok voltak ott bezárva. Kiengedték őket, de rájuk támadtak. Két főkolompos hergelte be őket. Kinyírta őket a parti, harc a többiekkel.
 
-Az egyik hulla spórákat lehelt ki, Ulfur lelángszórózza őket és a többi hullát is.  
-2 fogoly van, ők ájultak. 
+Az egyik hulla spórákat lehelt ki, Ulfur lelángszórózza őket és a többi hullát is. 2 fogoly van, ők ájultak. 
 
-Tovább egy újabb szobába. Kelin füstgránátot dob be, egy mikrohullámú fegyvert zsákmányolnak - közben Imperator megsérül egy mikrohullámú gránát robbanásától. A víz begyógyítja az ilyen jellegű sebeit.  
-A következő szobából gomba spórák által megfertőzött syle security stáb ront ki (Klosto emberei).  
-Imperator felforralja, szétpukkasztja őket a fegyverrel, ami illegális, kb. mindenhol be van tiltva.  
-Kelin kidobja a taccsot, majd felháborodásában megsemmisíti a fegyvert. Imperator kikerül Royo befolyása alól pár pillanatra. Vissza akar menni a Penganra.  
-Ulfur bemegy a stáb szobájába, elkapja a nyakát egy csáp, de a lángszóró segít. A parti visszamegy Afroditére töltekezni.
+Tovább egy újabb szobába. Kelin füstgránátot dob be, egy mikrohullámú fegyvert zsákmányolnak - közben Imperator megsérül egy mikrohullámú gránát robbanásától. A víz begyógyítja az ilyen jellegű sebeit.
+
+A következő szobából gomba spórák által megfertőzött syle security stáb ront ki (Klosto emberei). Imperator felforralja, szétpukkasztja őket a fegyverrel, ami illegális, kb. mindenhol be van tiltva.
+
+Kelin kidobja a taccsot, majd felháborodásában megsemmisíti a fegyvert. Imperator kikerül Royo befolyása alól pár pillanatra. Vissza akar menni a [Penganra](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan). Ulfur bemegy a stáb szobájába, elkapja a nyakát egy csáp, de a lángszóró segít. A parti visszamegy Afroditére töltekezni.
 
 ## A fanatikus kihallgatása
 
-Kihallgatják a fiatalabb syle vallásos foglyot.  
-Azt mondja, hogy társaival részt vettek a bázis és csapdák építésében. A mikrohullámú fegyverek a gombák terjedésének megakadályozására szolgáltak. A vallásos syle-ok kolóniája elég fanatikus, ortodoxnak számítanak.  
+Kihallgatják a fiatalabb syle vallásos foglyot.
+
+Azt mondja, hogy társaival részt vettek a bázis és csapdák építésében. A mikrohullámú fegyverek a gombák terjedésének megakadályozására szolgáltak. A vallásos syle-ok kolóniája elég fanatikus, ortodoxnak számítanak.
+
 Visszaindul a parti Afroditére. Közben hatalmas szél kerekedett savas esővel. 3 csápos növény támad rájuk, de sikerül legyőzni őket és visszakúszni a hajóra.
 
 ## Harc
 
-Felszerelkezett a parti, Afroditével közelebb repülnek a bázis melletti fennsíkhoz. A hajó hajtóműveivel felperzselik a fennsík és bázis felé vezető utat, hogy gombátlanítsák.  
-A bázisra érve a biztonsági felvételeken látják, ahogy a két fogoly megtalálja a szétmikrózott biztonsági őröket, akikből spórák szabadulnak ki. Gomba spóra zombik lesznek belőlük. A parti összeakad velük, megy a lángszórózás, gránátozás.  
-Ulfurt megkarcolja az egyik a mérgező karmával.
+Felszerelkezett a parti, Afroditével közelebb repülnek a bázis melletti fennsíkhoz. A hajó hajtóműveivel felperzselik a fennsík és bázis felé vezető utat, hogy gombátlanítsák.
+
+A bázisra érve a biztonsági felvételeken látják, ahogy a két fogoly megtalálja a szétmikrózott biztonsági őröket, akikből spórák szabadulnak ki. Gomba spóra zombik lesznek belőlük. A parti összeakad velük, megy a lángszórózás, gránátozás. Ulfurt megkarcolja az egyik a mérgező karmával.
 
 Levágták a gombi syle-okat. Kelint is megkarmolták. Visszamennek Afroditére, a vihar egyre durvább lesz, kb. másfél óra múlva annyira durva lesz, hogy nem tudnak majd ott maradni.
 
@@ -51,7 +52,7 @@ Kelin elégeti a holttestet, felveszi videóra is. Mindent felvisznek a csapatsz
 Kiérnek az űrbe, át a tripla aszteroida gyűrűn. A pilóta nagyon büszke magára, kap fizetésemelést.  
 Kelin beszél Imperatorral, aki furcsán viselkedik, Royo bosszúszomja meglátszik rajta. Kelin rájön, hogy a kő befolyása alatt lehet. Kelin anonim elküldi Shin Leiko elégetésének videóját a Puer sajtóorgánumainak. Nagy társadalmi vita lángol fel.
 
-Elindulnak a Penganra.
+Elindulnak a [Penganra](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Pengan).
 
 ---
 ---
