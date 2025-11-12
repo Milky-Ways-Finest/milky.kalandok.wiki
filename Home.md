@@ -2,7 +2,6 @@
 
 Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Ways-Finest/milky/wiki).
 
----
 ## Játékos Karakterek
 
 - [Imperator Rex](jk.geoniboi.md)
