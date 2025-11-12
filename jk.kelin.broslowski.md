@@ -12,31 +12,12 @@
 - Könnyűtestű, halk mozgású, de sebezhető
 
 ---
-## ⚜️ Stats - Faith Accelerated
-
-Refresh: 4
-
-### Approaches
-
-- Careful: +2
-- Clever: +2
-- Flashy: +1
-- Forceful: +1
-- Quick: +5
-- Sneaky: +4
-
-### Stunts
-- Meglepetés esetén +2 attack fizikai támadás esetén (sneaky)
-- Méregfiola dobálás harc közben (create advantage) (quick)
-- Elsőnek mozdul események belendülése előtti pillanatban
-- Kalandonként 1x egy ismeretlen szimpatikusnak talál
-
----
 ### ⚜️ Stats - Faith Core + háziszabályok
 
 Refresh: 6
 
 ### Physical
+
 - Fight: 3
 - Move: 4
 - Physique: 1
@@ -45,6 +26,7 @@ Refresh: 6
 - Stealth: 3
 
 ### Mental
+
 - Intellect: 0
 - Investigate: 1
 - Streetwise: 2
@@ -52,12 +34,14 @@ Refresh: 6
 - Will: ???
 
 ### Social
+
 - Charisma: 1
 - Intimidation: 0
 - Manipulation: 0
 - Resources: 0
 
 ### Stunts (3)
+
 - ((Meglepetés esetén +2 attack fizikai támadás esetén (stealth)))
 - Méregfiola dobálás harc közben (create advantage) (move)
 - Elsőnek mozdul események belendülése előtti pillanatban
@@ -119,3 +103,23 @@ Rátalál a Hydro nemesség.
 Birodalmi koronázási ékszerek.
 
 ---
+---
+## ⚜️ Archive: Stats - Faith Accelerated
+
+Refresh: 4
+
+### Approaches
+
+- Careful: +2
+- Clever: +2
+- Flashy: +1
+- Forceful: +1
+- Quick: +5
+- Sneaky: +4
+
+### Stunts
+
+- Meglepetés esetén +2 attack fizikai támadás esetén (sneaky)
+- Méregfiola dobálás harc közben (create advantage) (quick)
+- Elsőnek mozdul események belendülése előtti pillanatban
+- Kalandonként 1x egy ismeretlen szimpatikusnak talál
