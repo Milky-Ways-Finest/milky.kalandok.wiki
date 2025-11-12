@@ -4,6 +4,10 @@
 
 Helyszín: [Gyémánthíd űrállomás](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Gy%C3%A9m%C3%A1nth%C3%ADd)
 
+⭕ TODO ⭕
+
+Geid Baul: Safe Space biztonsági cégét tönkretettük, aztán megvettük.
+
 ---
 Az alábbiak a parti kalandja után nyilvánosságra kerülő hírek összegzése:
 

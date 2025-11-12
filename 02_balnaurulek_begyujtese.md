@@ -1,4 +1,4 @@
-# Bálnaturha begyűjtése az XYZ bolygón
+# Bálnaürülék begyűjtése az XYZ bolygón
 
 ⭕TODO⭕
 

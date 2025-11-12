@@ -42,13 +42,13 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 ---
 ## Kalandok Hogyvolt oldalai
 
-[01. Bálnaturha begyűjtése](01_balnaturha_begyujtese)
+[01. Krr'takh parancsnok](01_krrtakh_parancsnok)
 
-[02. Fuzzballs zenekar elhozása a Humm bolygóról](02_fuzzballs_humm)
+[02. Bálnaürülék begyűjtése](02_balnaurulek_begyujtese)
 
-[03. Krr'takh parancsnok](03_krrtakh_parancsnok)
+[03. Fuzzballs zenekar elhozása a Humm bolygóról](03_fuzzballs_humm)
 
-[04. Szuperüzemanyag rablás](04_szuperuzemanyag_rablas)
+[04. Szuperüzemanyag rablás a Gyémánthíd űrállomásról](04_szuperuzemanyag_rablas)
 
 [05. Androméda galaxis eltűnése](05_andromedia_galaxis_eltunese)
 

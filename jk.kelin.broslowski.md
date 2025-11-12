@@ -14,35 +14,39 @@
 ---
 ### ⚜️ Stats - Faith Core + háziszabályok
 
+```
 Refresh: 7
+```
 
-4: 1db
-3: 2db
-2: 3db
-1: 4db
 ### Physical
 
-- Fight: 3
-- Move: 4
-- Physique: 1
-- Pilot: 0
-- Shoot/Perception: 2
-- Stealth: 3
+```
+3: Fight
+4: Move
+1: Physique
+0: Pilot
+3: Shoot/Perception
+3: Stealth
+```
 
 ### Mental
 
-- Intellect: 0
-- Investigate: 1
-- Streetwise: 2
-- Technology: 1
-- Will: 0
+```
+0: Intellect
+1: Investigate
+2: Streetwise
+1: Technology
+0: Will
+```
 
 ### Social
 
-- Charisma: 1
-- Intimidation: 0
-- Manipulation: 0
-- Resources: 2
+```
+1: Charisma
+0: Intimidation
+Manipulation: 0
+Resources: 2
+```
 
 ### Stunts (3)
 
