@@ -18,6 +18,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 ---
 ## Szabályok
 
+- [Fate core + háziszabályok](https://github.com/Milky-Ways-Finest/milky/wiki/%5BStat%5D-Szab%C3%A1lyok)
 - [Fari Fate app](https://fari.app)
 - [Fate Dice](https://matita.github.io/fatedice/)
 - [Fate Stunts](rule_fate_stunts)
