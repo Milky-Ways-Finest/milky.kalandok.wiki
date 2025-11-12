@@ -35,7 +35,7 @@ SKILLS:
 ---
 ### ⚜️ Stats - Faith Core + háziszabályok
 
-Refresh: 8
+Refresh: 7
 
 ### Physical
 - Fight: 4
