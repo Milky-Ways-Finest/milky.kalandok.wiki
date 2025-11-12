@@ -1,7 +1,6 @@
 # Imperator Rex
 
-"A bulicsászár".\
-Pengan önjelölt [galateán](./Faj:-Galateán) bulicsászára, hivatalosan királya.
+Pengan önjelölt [galateán](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Galate%C3%A1n) "bulicsászára", hivatalosan királya.
 
 ## Aspects
 
@@ -70,7 +69,7 @@ Refresh: 5
 ---
 ## Megjelenés, faj
 
-XXXX. [Galateán](./Faj:-Galateán).
+XXXX. [Galateán](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Galate%C3%A1n).
 
 ---
 ## Rokonok
