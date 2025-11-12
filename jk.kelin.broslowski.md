@@ -4,17 +4,17 @@
 
 ## Aspects
 
-- High Concept: Hotshot syle fajú betörő ninja (macskaszerű humán)
-- Trouble: egy kaland értékesebb, mint a végtelen luxus
+- High Concept: Hotshot betörő ninja syle
 - Trouble: sokkal tartozik Ulfurnak
 - Kopoltyú bioware
 - Méregmester
+  - TODO: milyen iskola. Akik a bioware-t csinálták?
 - Könnyűtestű, halk mozgású, de sebezhető
 
 ---
 ### ⚜️ Stats - Faith Core + háziszabályok
 
-Refresh: 6
+Refresh: 7
 
 ### Physical
 
@@ -31,7 +31,7 @@ Refresh: 6
 - Investigate: 1
 - Streetwise: 2
 - Technology: 0
-- Will: ???
+- Will: 0
 
 ### Social
 
@@ -42,10 +42,9 @@ Refresh: 6
 
 ### Stunts (3)
 
-- ((Meglepetés esetén +2 attack fizikai támadás esetén (stealth)))
-- Méregfiola dobálás harc közben (create advantage) (move)
-- Elsőnek mozdul események belendülése előtti pillanatban
-- Kalandonként 1x egy ismeretlen szimpatikusnak talál
+- Meglepetésnél `+2` attack fizikai támadás esetén (Stealth)
+- Méregfiola dobálás harc közben (create advantage) (Move)
+- Kalandonként 1x egy ismeretlen szimpatikusnak talál (Charisma?)
 
 ---
 ## Felszerelés
@@ -67,6 +66,7 @@ Apja: [Chedar Broslowski](./NJK:-Chedar-Broslowski)
 
 ---
 ## Háttér
+
 A multikulti [FŰRÉSZ Unióból](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) származik, szülei a [Tudós Hernyók](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) bolygóján voltak diplomaták.
 Már fiatal korában kiütközött a fényes tárgyak eltulajdonításának vágya, emiatt sokszor kellemetlen helyzetbe hozta magát és szüleit.
 
@@ -86,6 +86,8 @@ Visszatért Buborékvárosba, folytatta a kémtevékenységet, de kleptomániáj
 Közben Elior Klosto [Konzorciumból](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) toborzott bérgyilkos PMC-ket küldött rá, bosszúja elől nem volt hova bújni. Kelin egyik szemét elvesztette, de túlélte a támadásokat. Megrendezte a halálát, erősen remélte, hogy hihetően. A konzorcium fejvadászaival folytatott összecsapás során ismerkedett meg [Ulfurral](./JK:-Ulfur) az űrvikinggel, majd később [Imperator Rexszel](./JK:-Imperator-Rex), a [galateán](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) bulicsászárral.
 
 2 éve jelentett utoljára a Hernyóknak. Eléggé szégyenli magát a lebukás miatt és fél is, hogy ráakad a Hydro nemessége, vagy Klosto emberei.
+
+Jellem: egy kaland értékesebb, mint a végtelen luxus
 
 ---
 ## Kérdések
