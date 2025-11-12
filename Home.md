@@ -52,7 +52,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 
 [04. Szuperüzemanyag rablás a Gyémánthíd űrállomásról](04_szuperuzemanyag_rablas)
 
-⚜️ BREAKTHROUGH. `+1` Skill pont, `+1` Refresh
+⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
 
 [05. Androméda galaxis eltűnése](05_andromedia_galaxis_eltunese)
 
@@ -68,11 +68,11 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 
 [11. Titkos laboratórium a Fulgetta bolygón](11_laboratorium_fulgetta_bolygon)
 
-⚜️ BREAKTHROUGH. `+1` Skill pont, `+1` Refresh
+⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
 
 [12. Bosszú Penganon](12_bosszu_penganon)
 
-⚜️ BREAKTHROUGH. `+1` Skill pont, `+1` Refresh
+⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
 
 [13. Geid Baud bosszúja](13_geid_baul_bosszuja)
 

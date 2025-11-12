@@ -8,54 +8,45 @@ Pengan önjelölt [galateán](https://github.com/Milky-Ways-Finest/milky/wiki/Fa
 - Trouble: Galateán celeb-szökevény
 - Ex-Praetorian
 - Divat influencer
-- 
 
-## ⚜️ Stats - Faith Accelerated
-
-Refresh: 4 (aktuális: XX)
-
-## Approaches
-
-- Careful: 0
-- Clever: +1
-- Flashy: +2
-- Forceful: +6
-- Quick: +5
-- Sneaky: +1
-
-## Stunts (5)
-
-- Big Fucking Omnigun: +2 Forceful lövöldözésre
-- Pengan Lelke: játékalkalmanként egyszer megment az ereklye
-- Kőtest: +2 Defence sérüléssel szemben
-- Szupererő: +2 Forceful közelharcra
-- Kőbőr: +2 stressz kocka
 
 ---
 ### ⚜️ Stats - Faith Core + háziszabályok
 
+
+```
 Refresh: 5
+```
 
 ### Physical
-- Fight: xx
-- Move: xx
-- Physique: xx
-- Pilot: xx
-- Shoot/Perception: xx
-- Stealth: xx
+
+```
+0: Fight
+0: Move
+0: Physique
+0: Pilot
+0: Shoot/Perception
+0: Stealth
+```
 
 ### Mental
-- Intellect: xx
-- Investigate: xx
-- Streetwise: xx
-- Technology: xx
-- Will: xx
+
+```
+0: Intellect: xx
+0: Investigate: xx
+0: Streetwise: xx
+0: Technology: xx
+0: Will: xx
+```
 
 ### Social
-- Charisma: xx
-- Intimidation: xx
-- Manipulation: xx
-- Resources: xx
+
+```
+0: Charisma
+0: Intimidation
+0: Manipulation
+0: Resources
+```
 
 ### Stunts (3)
 - xx
@@ -98,3 +89,24 @@ xxxxx
 xxxxx
 
 ---
+---
+## ⚜️ Archív: Stats - Faith Accelerated
+
+Refresh: 4 (aktuális: XX)
+
+## Approaches
+
+- Careful: 0
+- Clever: +1
+- Flashy: +2
+- Forceful: +6
+- Quick: +5
+- Sneaky: +1
+
+## Stunts (5)
+
+- Big Fucking Omnigun: +2 Forceful lövöldözésre
+- Pengan Lelke: játékalkalmanként egyszer megment az ereklye
+- Kőtest: +2 Defence sérüléssel szemben
+- Szupererő: +2 Forceful közelharcra
+- Kőbőr: +2 stressz kocka

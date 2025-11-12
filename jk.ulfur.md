@@ -11,57 +11,47 @@
 - Kiskirályság fenntartása küzdelmes
 
 ---
-## ⚜️ Stats - Faith Accelerated
-
-
-## Approaches
-
-- Careful: +2
-- Clever: +1
-- Flashy: +0
-- Forceful: +6
-- Quick: +5
-- Sneaky: +1
-
-SKILLS:
-
-## Stunts
-
-- Harci üvöltés:  +2 Force Attack
-- Berserker:      +2 Force Defend
-- Gyors kitérés:  +2 Quick Defend
-- Késsel!:        +2 Quick Attack
-
----
 ### ⚜️ Stats - Faith Core + háziszabályok
 
+
+```
 Refresh: 6
+```
 
 ### Physical
-- Fight: 4
-- Move: 2
-- Physique: 3
-- Pilot: xx
-- Shoot/Perception: 3
-- Stealth: 2
+
+```
+4: Fight
+2: Move
+3: Physique
+0: Pilot
+3: Shoot/Perception
+2: Stealth
+```
 
 ### Mental
-- Intellect: xx
-- Investigate: 1
-- Streetwise: 2
-- Technology: xx
-- Will :1
+
+```
+0: Intellect
+1: Investigate
+2: Streetwise
+0: Technology
+1: Will
+```
 
 ### Social
-- Charisma: 1
-- Intimidation: 1
-- Manipulation: xx
-- Resources: 2
+
+```
+1: Charisma
+1: Intimidation
+0: Manipulation
+2: Resources
+```
 
 ### Stunts (3)
+
 - zéró G harci képzés
 - xx
-
 
 ---
 ## Felszerelés
@@ -73,12 +63,12 @@ Refresh: 6
 ---
 ## Megjelenés, faj
 
-Vad kinézetű űrviking.\
-Humán a [Karavánból](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n).
+Vad kinézetű űrviking. Humán a [Karavánból](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n).
 
 ---
 ## Rokonok
-Apja: xx (delfin)
+
+Apja: xx (delfin, a Karavánból)
 
 ---
 ## Háttér
@@ -101,3 +91,24 @@ xxxxx
 xxxxx
 
 ---
+---
+## ⚜️ Stats - Faith Accelerated
+
+
+## Approaches
+
+- Careful: +2
+- Clever: +1
+- Flashy: +0
+- Forceful: +6
+- Quick: +5
+- Sneaky: +1
+
+SKILLS:
+
+## Stunts
+
+- Harci üvöltés:  +2 Force Attack
+- Berserker:      +2 Force Defend
+- Gyors kitérés:  +2 Quick Defend
+- Késsel!:        +2 Quick Attack
