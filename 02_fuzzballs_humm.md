@@ -5,6 +5,8 @@ Zrbiz a [Csillagpor Élménypark űrállomás](https://github.com/Milky-Ways-Fin
 ⭕TODO⭕
 **??? Mi történt pontosan ???**
 
+Volt egy terminátor-csontváz-szerű testőrük.
+
 El kellett rejteni a macikat ???  
 Imperator megszexualizálta az egyik kis macit már Afrodité fedélzetén hazafelé...
 
