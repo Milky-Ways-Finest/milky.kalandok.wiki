@@ -1,14 +1,14 @@
-# Imperator Rex
+# Geoniboi
 
-Pengan önjelölt [galateán](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Galate%C3%A1n) "bulicsászára", hivatalosan királya.
+Pengan önjelölt [galateán](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Galate%C3%A1n) "bulicsászára", hivatalosan királya. Volt.
 
 ## Aspects
 
 - High Concept: Galateán Ex-bulicsászár
-- Trouble: Bosszúvágy, Sötétség. Meg kell ölni Pengan trónbitorlóját!
-- Elit testőr dezertőr
-- High-tech Cyborg Omnigun-nal
-- Pengan Lelke ősi ereklye
+- Trouble: Galateán celeb-szökevény
+- Ex-Praetorian
+- Divat influencer
+- 
 
 ## ⚜️ Stats - Faith Accelerated
 
