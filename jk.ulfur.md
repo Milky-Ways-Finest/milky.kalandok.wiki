@@ -13,7 +13,6 @@
 ---
 ### ⚜️ Stats - Faith Core + háziszabályok
 
-
 ```
 Refresh: 6
 ```
@@ -92,7 +91,7 @@ xxxxx
 
 ---
 ---
-## ⚜️ Stats - Faith Accelerated
+## ⚜️ Archive - Stats - Faith Accelerated
 
 
 ## Approaches
