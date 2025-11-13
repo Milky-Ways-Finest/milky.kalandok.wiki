@@ -4,9 +4,9 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 
 ## Játékos Karakterek
 
-- [Imperator Rex](jk.geoniboi.md)
 - [Kelin Broslowski](jk.kelin.broslowski)
 - [Ulfur](jk.ulfur)
+- [Imperator Rex](jk.geoniboi.md) (nyugalmazott karakter)
 
 ## Adatlapok
 
