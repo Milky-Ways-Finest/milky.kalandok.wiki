@@ -10,7 +10,7 @@ Kalandjaink leirata a [Milky Way's Finest világán](https://github.com/Milky-Wa
 
 - [Kelin Broslowski](jk.kelin.broslowski)
 - [Ulfur](jk.ulfur)
-- [Imperator Rex](jk.geoniboi.md) (nyugalmazott karakter)
+- [Geoniboi](jk.geoniboi.md) (alias Imperator Rex. Nyugalmazott karakter)
 
 ## Adatlapok
 
