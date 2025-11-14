@@ -20,7 +20,7 @@
 - [Fate Stunts](rule_fate_stunts)
 - [Márk ideiglenes rendszere](rule_mark_rendszere)
 
-## Nem Játékos Karakterek
+## Nem Játékos segítő karakterek
 
 - [Afrodité](njk.afrodite) az élő hajtómű és űrhajó
 - [Kilégzés](njk.kilegzes) a hacker gombatelep
