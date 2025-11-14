@@ -13,9 +13,7 @@
 - [A parti erőforrásai](data.eroforrasok)
 - [Afrodité fedélzetén levő karakterek](data.afrodite.fedelzeten)
 
-
-
-## Rule resources
+## Rule resources, apps
 
 - [Fari Fate app](https://fari.app)
 - [Fate Dice](https://matita.github.io/fatedice/)
