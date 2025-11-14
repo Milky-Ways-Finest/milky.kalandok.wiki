@@ -1,6 +1,6 @@
 # Kalandjaink a [Milky Way világán](https://github.com/Milky-Ways-Finest/milky/wiki)
 
-## [Fate core + háziszabályok](https://github.com/Milky-Ways-Finest/milky/wiki/%5BStat%5D-Szab%C3%A1lyok) ⚜️
+## [Fate Milky szabályok](https://github.com/Milky-Ways-Finest/milky/wiki/%5BStat%5D-Szab%C3%A1lyok) ⚜️
 
 ## Játékos Karakterek
 
