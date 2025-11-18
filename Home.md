@@ -72,7 +72,7 @@
 <br />
 
 TODO besorolni kalandot:
-- Astaala biznisz, Torf űrhajóra besunnyogás. Torf holdbázis, művésznő beszivárgott.
+- Astaala biznisz (térkapu darabokat gyűjtöget), Torf űrhajóra besunnyogás. Torf holdbázis, művésznő beszivárgott.
 
 
 ---
