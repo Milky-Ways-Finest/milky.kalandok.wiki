@@ -50,31 +50,29 @@
 
 [05. Androméda galaxis eltűnése](05_andromedia_galaxis_eltunese)
 
-[06. A Szépség vége III. megtalálása](06_szepseg_vege_3_megtalalasa)
+[06. Astaala](06_astaala)
 
-[07. Bifff megtalálása](07_bifff_megtalalasa)
+[07. A Szépség vége III. megtalálása](07_szepseg_vege_3_megtalalasa.md)
 
-[08. Afrodité felszerelése a Hátsó Szándékkal](08_afrodite_felszerelese_a_hatso_szandekkal)
+[08. Bifff megtalálása](08_bifff_megtalalasa.md)
 
-[09. Rajtaütés Elior Klosto hajóján a Mihi Caruson](09_rajtautes_mihi_caruson)
+[09. Afrodité felszerelése a Hátsó Szándékkal](09_afrodite_felszerelese_a_hatso_szandekkal.md)
 
-[10. Elior Klosto pallazzója a Puer bolygón](10_puer_elior_klosto_palazzo)
+[10. Rajtaütés Elior Klosto hajóján a Mihi Caruson](10_rajtautes_mihi_caruson.md)
 
-[11. Titkos laboratórium a Fulgetta bolygón](11_laboratorium_fulgetta_bolygon)
+[11. Elior Klosto pallazzója a Puer bolygón](11_puer_elior_klosto_palazzo.md)
 
-⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
-
-[12. Bosszú Penganon](12_bosszu_penganon)
+[12. Titkos laboratórium a Fulgetta bolygón](12_laboratorium_fulgetta_bolygon.md)
 
 ⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
 
-[13. Geid Baul bosszúja](13_geid_baul_bosszuja)
+[13. Bosszú Penganon](13_bosszu_penganon.md)
+
+⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
+
+[14. Geid Baul bosszúja](14_geid_baul_bosszuja.md)
 
 <br />
-
-TODO besorolni kalandot:
-- Astaala biznisz (térkapu darabokat gyűjtöget), Torf űrhajóra besunnyogás. Torf holdbázis, művésznő beszivárgott.
-
 
 ---
 ## NEXT
