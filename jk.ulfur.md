@@ -11,6 +11,13 @@
 - Kiskirályság fenntartása küzdelmes
 
 ---
+### Consequence
+
+- [ ] Minor (2):
+- [x] Moderate (4): Hatalmasat zuhant, összetört csontok
+- [ ] Major (6):
+
+---
 ### ⚜️ Stats - Fate Milky
 
 ```
