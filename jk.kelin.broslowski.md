@@ -16,7 +16,7 @@
 - megsérült a szkafanderem
 
 ---
-### ⚜️ Stats - Faith Milky
+### ⚜️ Stats - Fate Milky
 
 ```
 Refresh: 6, 5
