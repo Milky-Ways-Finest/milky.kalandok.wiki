@@ -13,7 +13,8 @@
 
 ## Consequence
 
-- megsérült a szkafanderem
+- Minor: megsérült a szkafanderem
+- Minor: oxigénhiányos állapot
 
 ---
 ### ⚜️ Stats - Fate Milky
