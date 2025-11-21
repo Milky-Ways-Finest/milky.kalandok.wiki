@@ -12,7 +12,7 @@ Genetikailag tökéletesített torf szuperkatona. „No hablo idioma extranjero.
 
 ## Consequence
 
-\-Egy tőr elveszett
+- Egy tőr elveszett
 
 ---
 ## ⚜️ Stats - Fate Milky
