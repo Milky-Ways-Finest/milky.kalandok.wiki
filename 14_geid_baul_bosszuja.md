@@ -16,3 +16,5 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - A levegő nyomás kezd nagyon lecsökkenni. Kelin kezd elkábulni.
 - Nexi tűnik fel, akin nincs szkafander, csak egy oxigénmaszk. Kezd keszonbeteg lenni.
 - Kelinnel belebegnek a légzsilipbe. Kelin beállítja a megfelelő életkörülményeket. Nexi kidőlt kicsit, Arlin nevét suttogja.
+- Kilégzés összefüggéstelenül beszél, interferencia zavarja meg a gombatelep harmóniáját. Azt sikerül kinyögnie, hogy a 4 fő vezeték azonosítói megkeveredtek. Egy rébuszt mond, amit megfejtve be tudjuk azonosítani a vezetékeket.
+- Ulfur és Zator elkezdik pumpálni a plazmát.
