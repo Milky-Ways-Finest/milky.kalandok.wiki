@@ -11,7 +11,7 @@
 - Kiskirályság fenntartása küzdelmes
 
 ---
-### ⚜️ Stats - Faith Core + háziszabályok
+### ⚜️ Stats - Faith Milky
 
 ```
 Refresh: 6
