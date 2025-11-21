@@ -9,3 +9,4 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Kilégzés tanácsára a parti próbálja izolálni a rendszereket.
 - A létfenntartást, gépházat sikerül leválasztani a számítógépről, a navigációt nem, oda bejut a vírus.
 - Kelin szkafandere a szerelés során enyhén megsérült és szivárog.
+- Zatornak elveszett egy tőre
