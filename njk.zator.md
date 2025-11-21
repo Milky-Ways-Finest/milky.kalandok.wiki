@@ -28,7 +28,7 @@ Refresh: 6
 2: Move
 3: Physique
 0: Pilot
-0: Shoot/Perception
+2: Shoot/Perception
 4: Stealth
 ```
 
@@ -39,7 +39,7 @@ Refresh: 6
 0: Investigate
 0: Streetwise
 0: Technology
-2: Will
+1: Will
 ```
 
 ### Social
@@ -48,7 +48,7 @@ Refresh: 6
 0: Charisma
 1: Intimidation
 0: Manipulation
-1: Resources
+0: Resources
 ```
 
 ### Stunts (3)
