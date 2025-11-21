@@ -1,6 +1,6 @@
 # Zator Hierro
 
-Genetikailak tökéletesített torf szuperkatona. „No hablo idioma extranjero.”
+Genetikailag tökéletesített torf szuperkatona. „No hablo idioma extranjero.”
 
 ## Aspects
 
