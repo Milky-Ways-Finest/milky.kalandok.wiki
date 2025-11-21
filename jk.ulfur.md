@@ -11,7 +11,7 @@
 - Kiskirályság fenntartása küzdelmes
 
 ---
-### ⚜️ Stats - Faith Milky
+### ⚜️ Stats - Fate Milky
 
 ```
 Refresh: 6
