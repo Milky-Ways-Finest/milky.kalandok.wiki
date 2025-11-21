@@ -20,7 +20,6 @@ Mental:   [ ] [ ] [ ] [ ]
 Physical: [ ] [ ] [ ] [ ]
 ```
 
----
 ## Consequence
 
 - [x] Minor (2): oxigénhiányos állapot
