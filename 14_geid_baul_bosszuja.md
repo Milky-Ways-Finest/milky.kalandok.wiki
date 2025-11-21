@@ -21,4 +21,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Kelin megmenti az elájult Arlint a kabinjában.
 - Kelin megtalálja a "blueprint" tervrajzokat a hajóról. Megtalálja, hol lehet közvetlenül rákapcsolódni Afroditére.
 - Közben a gravitáció össze-vissza kapcsol - irányban is. Zuhan a rengeteg törmelék. Ulfur és Zator szkafandere megsérül.
-- Kelin halad a szervízalagút felé.
+- Kelin halad a szervízalagút felé, bejut.
+- Leszed pár panelt, megtalálja Afrodité "testét", ahogy egybeolvad az űrhajó fémével. Afrodité teste recés felületű kőnek néz ki, érdekes spirálformákkal díszítve.
+- Kelin megtalálja az interfész dobozt, rákapcsolódik. Afrodité csak annyit ír: ", Vigyázz, mögötted!"
+- Kelin megpördül, valaki elkapja a lábát.
