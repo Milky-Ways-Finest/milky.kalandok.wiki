@@ -67,7 +67,7 @@
 
 ⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
 
-[13. Geid Baud bosszúja](13_geid_baul_bosszuja)
+[13. Geid Baul bosszúja](13_geid_baul_bosszuja)
 
 <br />
 
