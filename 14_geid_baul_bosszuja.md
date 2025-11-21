@@ -13,4 +13,6 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Zatornak elveszett egy tőre
 
 2025-11-21
-- x
+- A levegő nyomás kezd nagyon lecsökkenni. Kelin kezd elkábulni.
+- Nexi tűnik fel, akin nincs szkafander, csak egy oxigénmaszk. Kezd keszonbeteg lenni.
+- Kelinnel belebegnek a légzsilipbe. Kelin beállítja a megfelelő életkörülményeket. Nexi kidőlt kicsit, Arlin nevét suttogja.
