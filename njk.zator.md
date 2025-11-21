@@ -65,5 +65,5 @@ Refresh: 6
 ### Stunts (3)
 
 - MINDIG van nála egy doboz Emperador Prominente Ultrapremium
-- 2
+- Tánccal (Move) szociális képesség
 - 3
