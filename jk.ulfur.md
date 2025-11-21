@@ -11,6 +11,15 @@
 - Kiskirályság fenntartása küzdelmes
 
 ---
+## Stress
+
+```
+Mental:   [ ] [ ] [ ] [ ]
+
+Physical: [ ] [ ] [ ] [ ] [ ] [ ]
+```
+
+---
 ### Consequence
 
 - [ ] Minor (2):
