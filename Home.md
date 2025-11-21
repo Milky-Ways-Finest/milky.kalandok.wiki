@@ -28,6 +28,7 @@
 - [Művésznő](njk.muveszno) az alakváltó beszivárgó
 - [Nexi](njk.nexi) syle popsztár énekesnő a Puer bolygóról
 - [Rho'Nin](njk.rhonin) a libertáriánus sáskalény
+- [Zator](njk.zator) a szupertorf
 
 #### Ritka NJK
 
