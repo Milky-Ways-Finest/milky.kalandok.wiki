@@ -12,7 +12,9 @@ Genetikailag tökéletesített torf szuperkatona. „No hablo idioma extranjero.
 
 ## Consequence
 
-- Minor: néhány csonttörés
+- [x] Minor (2):  "Le"zuhant, néhány törött csont
+- [ ] Moderate (4):
+- [ ] Major (6):
 
 ---
 ## ⚜️ Stats - Fate Milky
