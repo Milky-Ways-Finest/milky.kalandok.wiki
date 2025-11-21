@@ -90,7 +90,7 @@ xxxxx
 
 ---
 ---
-## ⚜️ Archív: Stats - Faith Accelerated
+## ⚜️ Archív: Stats - Fate Accelerated
 
 Refresh: 4 (aktuális: XX)
 
