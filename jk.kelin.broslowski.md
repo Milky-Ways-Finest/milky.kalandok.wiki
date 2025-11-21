@@ -29,7 +29,7 @@ Physical: [ ] [ ] [ ] [ ]
 ## Aspektus állapotok
 
 - Megsérült a szkafanderem
-- Dezorientált sikítástól
+- Dezorientált szexrobot sikításától
 
 <br />
 
