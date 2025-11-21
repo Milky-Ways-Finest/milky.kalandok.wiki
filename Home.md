@@ -6,7 +6,7 @@
 
 - [Kelin Broslowski](jk.kelin.broslowski)
 - [Ulfur](jk.ulfur)
-- [Zator](njk.zator) a szupertorf
+- [Zator](njk.zator)
 - ([Geoniboi](jk.geoniboi) (alias Imperator Rex. Nyugalmazott karakter))
 
 ## Adatlapok
