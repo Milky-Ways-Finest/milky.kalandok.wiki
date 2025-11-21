@@ -10,12 +10,6 @@ Genetikailag tökéletesített torf szuperkatona. „No hablo idioma extranjero.
 - Campeón de baile (táncbajnok)
 - Fuego infernal del dragón (pokoltűz sárkányláng) 
 
-## Consequence
-
-- [x] Minor (2):  "Le"zuhant, néhány törött csont
-- [ ] Moderate (4):
-- [ ] Major (6):
-
 ---
 ## Stress
 
@@ -24,6 +18,14 @@ Mental:   [ ] [ ] [ ] [ ]
 
 Physical: [x] [x] [x] [x] [ ] [ ]
 ```
+
+## Consequence
+
+- [x] Minor (2):  "Le"zuhant, néhány törött csont
+- [ ] Moderate (4):
+- [ ] Major (6):
+
+<br />
 
 ---
 ## ⚜️ Stats - Fate Milky
