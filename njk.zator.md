@@ -1,0 +1,58 @@
+# Zator Hierro
+
+Genetikailak tökéletesített torf szuperkatona. „No hablo idioma extranjero.”
+
+## Aspects
+
+- High Concept: Mariscal de Sombras Súper-Torf (Árnyékmarsal szupertorf)
+- Trouble: „¡No me vengas tú a decir dónde puedo encender mi tabaco!” ("Nekem te ne pofázz, hogy hol gyújthatok rá!")
+- Piel de camaleón (kaméleon bőr)
+- Campeón de baile (táncbajnok)
+- Fuego infernal del dragón (pokoltűz sárkányláng) 
+
+## Consequence
+
+
+
+---
+### ⚜️ Stats - Fate Milky
+
+```
+Refresh: 6
+```
+
+### Physical
+
+```
+3: Fight
+2: Move
+3: Physique
+0: Pilot
+0: Shoot/Perception
+4: Stealth
+```
+
+### Mental
+
+```
+1: Intellect
+0: Investigate
+0: Streetwise
+0: Technology
+2: Will
+```
+
+### Social
+
+```
+0: Charisma
+1: Intimidation
+0: Manipulation
+1: Resources
+```
+
+### Stunts (3)
+
+- MINDIG van nála egy doboz Prominente Emperador Ultrapremium
+- 2
+- 3
