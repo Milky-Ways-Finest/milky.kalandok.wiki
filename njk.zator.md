@@ -17,6 +17,15 @@ Genetikailag tökéletesített torf szuperkatona. „No hablo idioma extranjero.
 - [ ] Major (6):
 
 ---
+## Stress
+
+```
+Mental:   [ ] [ ] [ ] [ ]
+
+Physical: [ ] [ ] [ ] [ ]
+```
+
+---
 ## ⚜️ Stats - Fate Milky
 
 ```
