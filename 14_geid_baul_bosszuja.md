@@ -24,4 +24,6 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Kelin halad a szervízalagút felé, bejut.
 - Leszed pár panelt, megtalálja Afrodité "testét", ahogy egybeolvad az űrhajó fémével. Afrodité teste recés felületű kőnek néz ki, érdekes spirálformákkal díszítve.
 - Kelin megtalálja az interfész dobozt, rákapcsolódik. Afrodité csak annyit ír: ", Vigyázz, mögötted!"
-- Kelin megpördül, valaki elkapja a lábát.
+- Kelin megpördül, valaki elkapja a lábát, egy szexrobot az vörös szemmel. Kelin elrúgja a folyósó végébe, de a robot sikítása megsérti a fülét.
+- Ulfur és Zator is harcol az aktivált szexrobotokkal. Zator tánncal eltéríti őket.
+- Újabb 2 robot érkezik.
