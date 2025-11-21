@@ -53,7 +53,7 @@ Ez után El Amigo visszaindult a fővárosba, a nagy stresszre, benyomott némi 
 - Ulfur vesz egy kiber-galateánt, Imperátor kinyeri belőle az őt "hajtó" rubin-szilánkot, amit Royo-ból hasított ki még Schmetterling anno.
 - Imperátor csomót flashback-el, a fenti műtét és fogvatartása is ekkor ugranak be
 - rájön a parti, hogy azért jelent meg a lepra, mert a galateánok mágikus lények és Royo közelsége látta el őket energiával. Amíg Imperátor elment ez az energia folyton csak fogyott.
-- Ulfur dumál a partin egy kaméleon-torffal, birizgálja a féltékenységét az új szuperkatonákkal szemben.
+- Ulfur dumál a partin egy kaméleon-torffal, Zatorral. Birizgálja a féltékenységét az új szuperkatonákkal szemben.
 - Ulfur jelenetet rendez, hogy "selejtes" az árú (a deaktivált kiber-galateán)
 - sikerült audenciát intézni El Presidentéhez. A kertből nyíló garázslejárón mennek le a föld alatti csarnokokba, amit (mint az egész kastélyt) még a humán tulajdonosa (Halusky-ház) épített anno.
 - oldalára dőlt, hiányos óriási humán szobor, interziás kőfalak
