@@ -50,7 +50,7 @@
 
 [05. Androméda galaxis eltűnése](05_andromedia_galaxis_eltunese)
 
-[06. Astaala](06_astaala)
+[06. Astaala, az űrcsiga](06_astaala)
 
 [07. A Szépség vége III. megtalálása](07_szepseg_vege_3_megtalalasa)
 
