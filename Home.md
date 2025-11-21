@@ -52,25 +52,25 @@
 
 [06. Astaala](06_astaala)
 
-[07. A Szépség vége III. megtalálása](07_szepseg_vege_3_megtalalasa.md)
+[07. A Szépség vége III. megtalálása](07_szepseg_vege_3_megtalalasa)
 
-[08. Bifff megtalálása](08_bifff_megtalalasa.md)
+[08. Bifff megtalálása](08_bifff_megtalalasa)
 
-[09. Afrodité felszerelése a Hátsó Szándékkal](09_afrodite_felszerelese_a_hatso_szandekkal.md)
+[09. Afrodité felszerelése a Hátsó Szándékkal](09_afrodite_felszerelese_a_hatso_szandekkal)
 
-[10. Rajtaütés Elior Klosto hajóján a Mihi Caruson](10_rajtautes_mihi_caruson.md)
+[10. Rajtaütés Elior Klosto hajóján a Mihi Caruson](10_rajtautes_mihi_caruson)
 
-[11. Elior Klosto pallazzója a Puer bolygón](11_puer_elior_klosto_palazzo.md)
+[11. Elior Klosto pallazzója a Puer bolygón](11_puer_elior_klosto_palazzo)
 
-[12. Titkos laboratórium a Fulgetta bolygón](12_laboratorium_fulgetta_bolygon.md)
-
-⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
-
-[13. Bosszú Penganon](13_bosszu_penganon.md)
+[12. Titkos laboratórium a Fulgetta bolygón](12_laboratorium_fulgetta_bolygon)
 
 ⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
 
-[14. Geid Baul bosszúja](14_geid_baul_bosszuja.md)
+[13. Bosszú Penganon](13_bosszu_penganon)
+
+⚜️ BREAKTHROUGH. `+1 Skill pont, +1 Refresh`
+
+[14. Geid Baul bosszúja](14_geid_baul_bosszuja)
 
 <br />
 
