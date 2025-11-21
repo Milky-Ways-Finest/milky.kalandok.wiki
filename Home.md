@@ -85,6 +85,5 @@
 ### NJK adatlap nekik
 
 - Kintaro (macskalény harcos Klosto hajóján)
-- Zator a kaméleon torf tiszt
 
 ---
