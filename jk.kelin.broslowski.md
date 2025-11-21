@@ -11,10 +11,14 @@
   - TODO: milyen iskola. Akik a bioware-t csinálták?
 - Könnyűtestű, halk mozgású, de sebezhető
 
+---
 ## Consequence
 
-- Minor: megsérült a szkafanderem
-- Minor: oxigénhiányos állapot
+- [x] Minor (2): oxigénhiányos állapot
+- [ ] Moderate (4)
+- [ ] Major (6):
+
+Megsérült a szkafanderem.
 
 <br />
 
