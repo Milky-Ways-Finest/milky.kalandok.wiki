@@ -6,7 +6,8 @@
 
 - [Kelin Broslowski](jk.kelin.broslowski)
 - [Ulfur](jk.ulfur)
-- [Geoniboi](jk.geoniboi) (alias Imperator Rex. Nyugalmazott karakter)
+- [Zator](njk.zator) a szupertorf
+- ([Geoniboi](jk.geoniboi) (alias Imperator Rex. Nyugalmazott karakter))
 
 ## Adatlapok
 
@@ -28,7 +29,6 @@
 - [Művésznő](njk.muveszno) az alakváltó beszivárgó
 - [Nexi](njk.nexi) syle popsztár énekesnő a Puer bolygóról
 - [Rho'Nin](njk.rhonin) a libertáriánus sáskalény
-- [Zator](njk.zator) a szupertorf
 
 #### Ritka NJK
 
