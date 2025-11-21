@@ -91,7 +91,7 @@ xxxxx
 
 ---
 ---
-## ⚜️ Archive - Stats - Faith Accelerated
+## ⚜️ Archive - Stats - Fate Accelerated
 
 
 ## Approaches
