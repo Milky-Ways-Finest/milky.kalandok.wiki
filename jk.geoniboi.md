@@ -11,7 +11,7 @@ Pengan önjelölt [galateán](https://github.com/Milky-Ways-Finest/milky/wiki/Fa
 
 
 ---
-### ⚜️ Stats - Faith Milky
+### ⚜️ Stats - Fate Milky
 
 
 ```
