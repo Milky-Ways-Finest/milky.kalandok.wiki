@@ -12,6 +12,15 @@
 - Könnyűtestű, halk mozgású, de sebezhető
 
 ---
+## Stress
+
+```
+Mental:   [ ] [ ] [ ] [ ]
+
+Physical: [ ] [ ] [ ] [ ]
+```
+
+---
 ## Consequence
 
 - [x] Minor (2): oxigénhiányos állapot
