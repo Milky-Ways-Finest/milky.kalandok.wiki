@@ -130,7 +130,7 @@ Birodalmi koronázási ékszerek.
 
 ---
 ---
-## ⚜️ Archive: Stats - Faith Accelerated
+## ⚜️ Archive: Stats - Fate Accelerated
 
 Refresh: 4
 
