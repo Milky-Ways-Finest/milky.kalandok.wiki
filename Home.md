@@ -25,7 +25,7 @@
 
 - [Afrodité](njk.afrodite) az élő hajtómű és űrhajó
 - [Kilégzés](njk.kilegzes) a hacker gombatelep
-- [Kintaro](njk.kintaro) macskalény harcos volt Klosto hajóján
+- ⭕[Kintaro](njk.kintaro) macskalény harcos volt Klosto hajóján
 - [Overkill](njk.overkill) a cuki mesterlövészcsaj
 - [Művésznő](njk.muveszno) az alakváltó beszivárgó
 - [Nexi](njk.nexi) syle popsztár énekesnő a Puer bolygóról
