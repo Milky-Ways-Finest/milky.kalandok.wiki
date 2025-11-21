@@ -20,4 +20,5 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Ulfur és Zator elkezdik pumpálni a plazmát.
 - Kelin megmenti az elájult Arlint a kabinjában.
 - Kelin megtalálja a "blueprint" tervrajzokat a hajóról. Megtalálja, hol lehet közvetlenül rákapcsolódni Afroditére.
-- Közben a gravitáció össze-vissza kapcsol - irányban is. Zuhan a rengeteg törmelék.
+- Közben a gravitáció össze-vissza kapcsol - irányban is. Zuhan a rengeteg törmelék. Ulfur és Zator szkafandere megsérül.
+- Kelin halad a szervízalagút felé.
