@@ -16,6 +16,8 @@
 - Minor: megsérült a szkafanderem
 - Minor: oxigénhiányos állapot
 
+<br />
+
 ---
 ### ⚜️ Stats - Fate Milky
 
@@ -88,6 +90,8 @@ Magas, nyúlánk humanoid macskaféle ([syle](./Faj:-Syle) fajú)
 ---
 ## Rokonok
 Apja: [Chedar Broslowski](./NJK:-Chedar-Broslowski)
+
+<br />
 
 ---
 ## Háttér
