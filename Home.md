@@ -6,7 +6,7 @@
 
 - [Kelin Broslowski](jk.kelin.broslowski)
 - [Ulfur](jk.ulfur)
-- [Geoniboi](jk.geoniboi.md) (alias Imperator Rex. Nyugalmazott karakter)
+- [Geoniboi](jk.geoniboi) (alias Imperator Rex. Nyugalmazott karakter)
 
 ## Adatlapok
 
