@@ -26,7 +26,10 @@ Physical: [ ] [ ] [ ] [ ]
 - [ ] Moderate (4)
 - [ ] Major (6):
 
-Megsérült a szkafanderem.
+## Aspektus állapotok
+
+- Megsérült a szkafanderem
+- Dezorientált sikítástól
 
 <br />
 
