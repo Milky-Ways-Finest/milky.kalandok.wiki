@@ -16,7 +16,7 @@
 - megsérült a szkafanderem
 
 ---
-### ⚜️ Stats - Faith Core + háziszabályok
+### ⚜️ Stats - Faith Milky
 
 ```
 Refresh: 6, 5
