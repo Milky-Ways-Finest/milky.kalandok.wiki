@@ -25,6 +25,10 @@ Physical: [x] [x] [x] [x] [x] [ ]
 - [ ] Moderate (4):
 - [ ] Major (6):
 
+## Aspektus állapotok
+
+- x
+
 <br />
 
 ---
