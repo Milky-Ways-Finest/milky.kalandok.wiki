@@ -28,3 +28,8 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Ulfur és Zator is harcol az aktivált szexrobotokkal. Zator tánncal eltéríti őket.
 - Újabb 2 robot érkezik.
 - Váltakozik a gravitáció, Kelin kettévág egy robotot, egy másikat bereptet egy szobába. Rázárja az ajtót.
+- JELEN ÁLLÁS: 
+  - A gravitáció jobbra (starboard side) húz. 
+  - Kelin a kabinoktól balra eső folyosón áll. Ezen a folyosón áll/fekszik az a két bot, akiket Ulfur taszított el magától, egyikük már rövidre lett zárva, a másik még működik.
+  - Ulfur és Zator a hajó jobb hátsó végében vannak. Zator belekapaszkodott az egyik kabin ajtajába, hogy ne zuhanjon le. Ulfur öt emeletet zuhant, de szerencsére nem sérült meg a zuhanástól, csak kezd kimerülni. Beesett két bot közé. 
+  - Összesen három raklap szexbot van a fedélzeten (pontos számuk nem ismert), ebből eddig hármat intéztetek el (1 Ulfur rövidre zárta, 1 Kelin kettévágta, 1 Kelin bezárta egy kabinba).
