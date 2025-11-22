@@ -27,3 +27,4 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Kelin megpördül, valaki elkapja a lábát, egy szexrobot az vörös szemmel. Kelin elrúgja a folyósó végébe, de a robot sikítása megsérti a fülét.
 - Ulfur és Zator is harcol az aktivált szexrobotokkal. Zator tánncal eltéríti őket.
 - Újabb 2 robot érkezik.
+- Váltakozik a gravitáció, Kelin kettévág egy robotot, egy másikat bereptet egy szobába. Rázárja az ajtót.
