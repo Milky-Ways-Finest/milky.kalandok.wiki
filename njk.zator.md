@@ -27,7 +27,7 @@ Physical: [x] [x] [x] [x] [x] [ ]
 
 ## Aspektus állapotok
 
-- x
+- épp nincs
 
 <br />
 
