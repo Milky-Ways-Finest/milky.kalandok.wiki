@@ -16,7 +16,7 @@
 ```
 Mental:   [ ] [ ] [ ] [ ]
 
-Physical: [ ] [ ] [ ] [ ] [ ] [ ]
+Physical: [x] [x] [x] [x] [x] [ ]
 ```
 
 ## Consequence
