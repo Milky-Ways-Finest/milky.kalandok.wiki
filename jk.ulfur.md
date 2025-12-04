@@ -25,6 +25,10 @@ Physical: [x] [x] [x] [x] [x] [ ]
 - [x] Moderate (4): Hatalmasat zuhant, összetört csontok
 - [ ] Major (6):
 
+## Ideiglenes aspektusok
+
+- Kiürült fúvókák
+
 <br />
 
 ---
