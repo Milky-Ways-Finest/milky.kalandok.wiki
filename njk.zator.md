@@ -27,7 +27,7 @@ Physical: [x] [x] [x] [x] [x] [ ]
 
 ## Aspektus állapotok
 
-- fizikailag kimerült a mászástól 2 g-ben
+- nincs légkör, alacsony oxigénszint
 
 <br />
 
