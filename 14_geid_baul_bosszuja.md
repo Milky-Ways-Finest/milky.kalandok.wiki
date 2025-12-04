@@ -28,12 +28,17 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Ulfur és Zator is harcol az aktivált szexrobotokkal. Zator tánncal eltéríti őket.
 - Újabb 2 robot érkezik.
 - Váltakozik a gravitáció, Kelin kettévág egy robotot, egy másikat bereptet egy szobába. Rázárja az ajtót.
-- JELEN ÁLLÁS: 
-  - A gravitáció jobbra (starboard side) húz. 
-  - Kelin a kabinoktól balra eső folyosón áll. Ezen a folyosón áll/fekszik az a két bot, akiket Ulfur taszított el magától, egyikük már rövidre lett zárva, a másik még működik.
-  - Ulfur és Zator a hajó jobb hátsó végében vannak. Zator belekapaszkodott az egyik kabin ajtajába, hogy ne zuhanjon le. Ulfur öt emeletet zuhant, de szerencsére nem sérült meg a zuhanástól, csak kezd kimerülni. Beesett két bot közé. 
+- Kelin a másik botot is legyőzte, majd visszajutott a szervizjáratba, hogy rákapcsolódjon Afroditéra. Magával vitt egy rádió relét, hogy az egész fedélzeten lehessen kommunikálni Afroditéval
+- Eközben Ulfur és Zator legyőzték a két botot, ám a gravitáció iránya megváltozott, ezért estek-keltek
+- A vírus elkezdte zavarni a rádiójeleket, ezért Kelin direktben kapcsolódott rá Afroditéra. 
+- Afrodité beteg. Valahogyan megfertőződött, és legyengült, gondolkodni is nehezére esik, a hajtóművet nem tudja beindítani, üzemanyagot nem tud szivattyúzni
+- Kelin szétkapcsola Afroditét a számítógéptől
+- Afrodité útmutatására Kelin elindult kézzel beadagolni a Naftát a hajó üzemanyagtartályán keresztül úszva (12-es)
+- Eközben Zator és Ulfur a hajó másik hajtóműve felé mentek, és szabotálták a fúvókákat azzal, hogy tönkretették a plazmavezetéket. Csak sajnos minden mást is, ami oda volt bekötve
+- Jelen állás:
   - Összesen három raklap szexbot van a fedélzeten (pontos számuk nem ismert), ebből eddig hármat intéztetek el (1 Ulfur rövidre zárta, 1 Kelin kettévágta, 1 Kelin bezárta egy kabinba).
-
-2025-12-04
-
-- xyz
+  - Nincs gravitáció (pontosabban oldalirányú gyorsulás nincs)
+  - Nincs légkör, mert a vírus kinyitotta a zsilipeket
+  - Zavarják a rádióadást
+  - Teljes sötétség van
+  - Afrodité állapota nem javult, miután lehúzták a számítógépről, valami még mindig bent van
