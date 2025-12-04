@@ -27,7 +27,7 @@ Physical: [x] [x] [x] [x] [x] [ ]
 
 ## Aspektus állapotok
 
-- épp nincs
+- fizikailag kimerült a mászástól 2 g-ben
 
 <br />
 
