@@ -28,6 +28,9 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Ulfur és Zator is harcol az aktivált szexrobotokkal. Zator tánncal eltéríti őket.
 - Újabb 2 robot érkezik.
 - Váltakozik a gravitáció, Kelin kettévág egy robotot, egy másikat bereptet egy szobába. Rázárja az ajtót.
+
+2025-12-04
+
 - Kelin a másik botot is legyőzte, majd visszajutott a szervizjáratba, hogy rákapcsolódjon Afroditéra. Magával vitt egy rádió relét, hogy az egész fedélzeten lehessen kommunikálni Afroditéval
 - Eközben Ulfur és Zator legyőzték a két botot, ám a gravitáció iránya megváltozott, ezért estek-keltek
 - A vírus elkezdte zavarni a rádiójeleket, ezért Kelin direktben kapcsolódott rá Afroditéra. 
