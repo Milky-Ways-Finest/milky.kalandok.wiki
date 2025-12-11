@@ -45,3 +45,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
   - Zavarják a rádióadást
   - Teljes sötétség van
   - Afrodité állapota nem javult, miután lehúzták a számítógépről, valami még mindig bent van
+
+2025-12-11
+
+- xy
