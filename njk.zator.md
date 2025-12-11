@@ -14,9 +14,9 @@ Genetikailag tökéletesített torf szuperkatona. „No hablo idioma extranjero.
 ## Stress
 
 ```
-Mental:   [x] [ ] [ ] [ ]
+Mental:   [] [ ] [ ] [ ]
 
-Physical: [x] [x] [x] [x] [x] [ ]
+Physical: [x] [] [] [] [] [ ]
 ```
 
 ## Consequence
