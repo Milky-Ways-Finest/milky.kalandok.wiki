@@ -36,7 +36,7 @@ Physical: [x] [x] [x] [x] [x] [ ]
 
 ```
 Refresh: 6
-Actual: 1
+Actual: 6
 ```
 
 ### Physical
