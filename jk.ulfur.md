@@ -35,7 +35,7 @@ Physical: [x] [x] [x] [x] [x] [ ]
 ### ⚜️ Stats - Fate Milky
 
 ```
-Refresh: 6
+Refresh: 6 (aktuális: 5)
 ```
 
 ### Physical
