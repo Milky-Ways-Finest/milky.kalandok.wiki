@@ -22,7 +22,7 @@ Physical: [ ] [ ] [ ] [ ]
 
 ## Consequence
 
-- [ ] Minor (2): oxigénhiányos állapot
+- [ ] Minor (2)
 - [ ] Moderate (4)
 - [ ] Major (6):
 
