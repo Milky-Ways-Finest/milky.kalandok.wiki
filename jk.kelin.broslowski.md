@@ -24,7 +24,7 @@ Physical: [ ] [ ] [ ] [ ]
 
 - [ ] Minor (2)
 - [ ] Moderate (4)
-- [ ] Major (6):
+- [ ] Major (6)
 
 ## Aspektus állapotok
 
