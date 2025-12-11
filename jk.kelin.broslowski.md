@@ -6,7 +6,7 @@
 
 - High Concept: Hotshot betörő ninja syle
 - Trouble: sokkal tartozik Ulfurnak
-- Kopoltyú bioware
+- Tudós hernyó kémhálózattól: Kopoltyú bioware
 - Méregmester
   - TODO: milyen iskola. Akik a bioware-t csinálták?
 - Könnyűtestű, halk mozgású, de sebezhető
