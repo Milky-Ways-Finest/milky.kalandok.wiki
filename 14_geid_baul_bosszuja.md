@@ -48,4 +48,5 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 
 2025-12-11
 
-- xy
+- Kelin beúszik a szárnyban levő üzemanyagban a szuperüzemanyag patronig és kézzel beinjektálja Afroditébe. A sugárzás veszélyes, de időben sikerül kiúszni.
+- Zator és Ulfur próbál kommunikálni Kilégzéssel.
