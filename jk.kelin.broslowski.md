@@ -91,6 +91,7 @@ TODO: beírni
 ---
 ## Felszerelés
 
+- (Elekro)mágneses végű grapling gun
 - Pókméreg
 - Póklézer
 - Vizi bányász szkafander
