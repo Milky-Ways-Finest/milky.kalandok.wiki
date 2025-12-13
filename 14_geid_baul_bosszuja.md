@@ -50,3 +50,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 
 - Kelin beúszik a szárnyban levő üzemanyagban a szuperüzemanyag patronig és kézzel beinjektálja Afroditébe. A sugárzás veszélyes, de időben sikerül kiúszni.
 - Zator és Ulfur próbál kommunikálni Kilégzéssel.
+- Kelin és Ulfur sikeresen visszaállítja a számítógépet gyári állapotra - kiirtva a vírust
+- Utána minhárman küzdenek a vírus által még irányított szexrobotokkal, de győznek
+- Afrodité nagyon beteg
+- A raktérben valami fura, torz alakot mutat a kamera, de csak egy pillanatra
