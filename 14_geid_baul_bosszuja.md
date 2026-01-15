@@ -54,3 +54,22 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Utána minhárman küzdenek a vírus által még irányított szexrobotokkal, de győznek
 - Afrodité nagyon beteg
 - A raktérben valami fura, torz alakot mutat a kamera, de csak egy pillanatra
+
+2026-01-15 
+
+- A hangárba ment a csapat, ahol felfordulást találtak, a naftás konténert felfeszegették, az összes rakományt szétszedték
+- Még két robot felbukkant, de könnyű volt kivégezni őket
+- Afrodité tolmácsolásában El Amigo elmondta, hogy érzékelt egy elektromágneses lökést, és valami sebesüléseket érzékel Afrodité testén
+- Ulfur és Zator elhagyták a fedélzetet, hogy mintát vegyenek a sérülésekből
+- Kilégzés kielemezte a videófelvételeket, és látta, hogy néhány robot elhagyta a fedélzetet, az egyik (9-es egység) a kezében egy emitterrel
+- Odakint szembetalálták magukat néhány robottal, köztük a 9-es egységgel, akinek a kezében az emitter fúvókákkal is fel van szerelve
+- Afrodité megpróbál asztrogálni egy úticélt
+- Kilégzés megpróbálja kiexportálni Afrodité személyiségének a kópiáját egy még úgy-ahogy működő szexrobottestbe
+- Ulfur épp támadni készül az egyik robotot a rámpánál. Az oxigénellátása megszűnt.
+- Kelin visszamegy fecskendőért és néhány adag naftáért. Az ő szkafanderén szakadás keletkezett.
+- Zator éppen birkózik egy robottal, amelyik rá próbál csimpaszkodni. Egymás kezeit szorítják
+
+- Ne felejtsétek hogy van még egy élő hajtóművetek, csak nincs beszerelve, és nem tudtok vele kommunikálni, de rá lehet szerelni rádiót
+
+
+<img width="736" height="410" alt="image" src="https://github.com/user-attachments/assets/db961089-513c-40e8-8db2-a19ace07bb6f" />
