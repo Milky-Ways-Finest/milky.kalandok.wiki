@@ -28,7 +28,7 @@ Physical: [ ] [ ] [ ] [ ]
 
 ## Aspektus állapotok
 
-- egyik szkafander reflektor eleme kisült
+Egyik szkafander reflektor eleme kisült.
 
 <br />
 
