@@ -37,7 +37,7 @@ Egyik szkafander reflektor eleme kisült.
 
 ```
 Refresh: 6
-Fate pont: 6, 5
+Fate pont: 6, 5, 4
 ```
 
 ### Physical
