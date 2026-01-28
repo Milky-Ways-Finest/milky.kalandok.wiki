@@ -68,6 +68,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Ulfur épp támadni készül az egyik robotot a rámpánál. Az oxigénellátása megszűnt.
 - Kelin visszamegy fecskendőért és néhány adag naftáért. Az ő szkafanderén szakadás keletkezett.
 - Zator éppen birkózik egy robottal, amelyik rá próbál csimpaszkodni. Egymás kezeit szorítják
+- Afrodité közli, hogy már amúgy sem bírja sokáig. Nincs benne annyi energia, hogy még egy ugrást végrehajtson, legfeljebb a legközelebbi, ismeretlen bolygóig tudja őket eljuttatni, ami nem is biztos, hogy lakható. De ha megkockáztatják, hogy KÖZVETLENÜL A VELŐJÉBE adagolnak a Sötét Naftából, akkor azzal elérhetik, hogy egy távolabbi ugrást tudjon végrehajtani, de egyúttal megpecsételik a sorsát is. Ha tudnak annyi időt nyerni, hogy időközben a személyiségét ki tudja exportálni egy üres robottestbe, akkor legalább robottest formában Afrodité személyiségének a kópiája velük tud maradni.
 
 Fontos
 - Ne felejtsétek hogy van még egy élő hajtóművetek, csak nincs beszerelve, és nem tudtok vele kommunikálni, de rá lehet szerelni rádiót
