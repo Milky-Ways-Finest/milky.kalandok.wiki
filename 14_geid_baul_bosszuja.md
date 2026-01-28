@@ -69,6 +69,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Kelin visszamegy fecskendőért és néhány adag naftáért. Az ő szkafanderén szakadás keletkezett.
 - Zator éppen birkózik egy robottal, amelyik rá próbál csimpaszkodni. Egymás kezeit szorítják
 
+Fontos
 - Ne felejtsétek hogy van még egy élő hajtóművetek, csak nincs beszerelve, és nem tudtok vele kommunikálni, de rá lehet szerelni rádiót
 
 
