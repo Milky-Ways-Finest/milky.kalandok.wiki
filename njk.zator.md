@@ -16,7 +16,7 @@ Genetikailag tökéletesített torf szuperkatona. „No hablo idioma extranjero.
 ```
 Mental:   [] [ ] [ ] [ ]
 
-Physical: [x] [] [] [] [] [ ]
+Physical: [] [] [] [] [] [ ]
 ```
 
 ## Consequence
