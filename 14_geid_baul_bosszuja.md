@@ -2,7 +2,7 @@
 
 Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 
-2025-11-12
+## 2025-11-12
 - Gelibnek hívják már (nővé operálta magát)
 - Flashback: Ulfur anno ellopta Geid Baul egyik fegyverét - ez is plusz sérelem a Safe Space tönkretétele mellett
 - Geid Baul minden nafta ládára nyomkövetőt tett anno. Így még Elior Klostonál zsákmányolt naftát is követni tudta.
@@ -12,7 +12,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Kelin szkafandere a szerelés során enyhén megsérült és szivárog.
 - Zatornak elveszett egy tőre
 
-2025-11-21
+## 2025-11-21
 - A levegő nyomás kezd nagyon lecsökkenni. Kelin kezd elkábulni.
 - Nexi tűnik fel, akin nincs szkafander, csak egy oxigénmaszk. Kezd keszonbeteg lenni.
 - Kelinnel belebegnek a légzsilipbe. Kelin beállítja a megfelelő életkörülményeket. Nexi kidőlt kicsit, Arlin nevét suttogja.
@@ -29,7 +29,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Újabb 2 robot érkezik.
 - Váltakozik a gravitáció, Kelin kettévág egy robotot, egy másikat bereptet egy szobába. Rázárja az ajtót.
 
-2025-12-04
+## 2025-12-04
 
 - Kelin a másik botot is legyőzte, majd visszajutott a szervizjáratba, hogy rákapcsolódjon Afroditéra. Magával vitt egy rádió relét, hogy az egész fedélzeten lehessen kommunikálni Afroditéval
 - Eközben Ulfur és Zator legyőzték a két botot, ám a gravitáció iránya megváltozott, ezért estek-keltek
@@ -46,7 +46,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
   - Teljes sötétség van
   - Afrodité állapota nem javult, miután lehúzták a számítógépről, valami még mindig bent van
 
-2025-12-11
+## 2025-12-11
 
 - Kelin beúszik a szárnyban levő üzemanyagban a szuperüzemanyag patronig és kézzel beinjektálja Afroditébe. A sugárzás veszélyes, de időben sikerül kiúszni.
 - Zator és Ulfur próbál kommunikálni Kilégzéssel.
@@ -75,7 +75,7 @@ Fontos
 
 <img width="736" height="410" alt="image" src="https://github.com/user-attachments/assets/db961089-513c-40e8-8db2-a19ace07bb6f" />
 
-2026-01-28
+## 2026-01-28
 
 - Folytatódik a harc a két hátsó thruster körül az űrjapán szexrobotok ellen, akik kis fúvókákkal közlekednek és fémdarabokat heggesztettek magukra, hogy harcban védve legyenek.
 - Kelin begyűjti a sötét naftát és a fecskendőt
@@ -88,10 +88,10 @@ Fontos
 
 ## Perszephoné 
 - Afrodité tudatát Kilégzés lementette egy űrjapán szexrobot testébe. Az ő új neve: Perszephoné
-- Perszephoné NEM rendelkezik Afrodité régi emlékeivel, csak kb. onnan, hogy a parti elcsaklizta őt a Hellfaces zsoldoscsapattól.
+- Perszephoné NEM rendelkezik Afrodité régi emlékeivel, csak kb. onnan, hogy a parti elcsaklizta Afroditét a Hellfaces zsoldoscsapattól. Ezzel gyakorlatilag egy új személy jött létre, aki kezd eltérni lassan Afrodité eredeti énjétől.
 
 ## Afrodité állapota
-- Kilégzés szerint az élő hajtómű egyfajta begubózott állapotba, sztázisba került, tehát nem halott
+- Kilégzés szerint az élő hajtómű egyfajta begubózott állapotba, sztázisba került, tehát nem halott.
 
 ## Célok
 - meggyógyítani Afroditét
