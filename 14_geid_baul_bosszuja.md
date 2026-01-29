@@ -100,10 +100,6 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Kilégzés szerint az élő hajtómű egyfajta begubózott állapotba, sztázisba került, tehát nem halott.
 
 ---
-## Célok
-- meggyógyítani Afroditét
-- új űrhajó szerzése, Afrodité biztonságba helyezése
-- El Amigo rehabilitálása - esetleg egy másik élő hajtómű segítségével
-- Astalla az Űrcsiga féle biznisz (térkapu darabok gyűjtése)
-- Geid Baul megkeresése és viszont-bosszú
-- A Kilencek mágikus ékkövek felkutatása (Royo (ő megmaradt?) és Odrienne könnye megvan)
+## [Nyitott témák](data.next)
+
+Következő kalandokra.
