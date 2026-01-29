@@ -62,7 +62,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Afrodité tolmácsolásában El Amigo elmondta, hogy érzékelt egy elektromágneses lökést, és valami sebesüléseket érzékel Afrodité testén
 - Ulfur és Zator elhagyták a fedélzetet, hogy mintát vegyenek a sérülésekből
 - Kilégzés kielemezte a videófelvételeket, és látta, hogy néhány robot elhagyta a fedélzetet, az egyik (9-es egység) a kezében egy emitterrel
-- Odakint szembetalálták magukat néhány robottal, köztük a 9-es egységgel, akinek a kezében az emitter fúvókákkal is fel van szerelve
+- Odakint szembetalálták magukat néhány robottal, köztük a 9-es egységgel, akinek a kezében az emitter és fúvókákkal is fel van szerelve
 - Afrodité megpróbál asztrogálni egy úticélt
 - Kilégzés megpróbálja kiexportálni Afrodité személyiségének a kópiáját egy még úgy-ahogy működő szexrobottestbe
 - Ulfur épp támadni készül az egyik robotot a rámpánál. Az oxigénellátása megszűnt.
@@ -78,10 +78,24 @@ Fontos
 2026-01-28
 
 - Folytatódik a harc a két hátsó thruster körül az űrjapán szexrobotok ellen, akik kis fúvókákkal közlekednek és fémdarabokat heggesztettek magukra, hogy harcban védve legyenek.
-
-⭕ TODO: beírni ide, mi történt ⭕
-
-- Ulfur befecskendezi Afrodité magjába a sötét naftát, aki ettől még erőt kap egy utolsó ugrásra
+- Kelin begyűjti a sötét naftát és a fecskendőt
+- a 9-es robot egység próbálja tovább lőni Afroditét az emitterrel, de többen is támadják a partiból
+- végül a parti legyőzi a robotokat és az emittert is megrongálják 
+- az utolsó robotot Kelin lövi le és előtte még üzen rajta keresztül Geid Baulnak, hogy megkeresik
+- Ulfur befecskendezi Afrodité velőjébe a sötét naftát, aki ettől még erőt kap egy utolsó hipertér ugrásra
 - "Stannum Aeterno": ezt mondta Afrodité utoljára mielőtt a sötét nafta hatására belépett a hipertérbe
 - Sanctum űrállomást irányozta be Afrodité
+
+## Perszephoné 
 - Afrodité tudatát Kilégzés lementette egy űrjapán szexrobot testébe. Az ő új neve: Perszephoné
+- Perszephoné NEM rendelkezik Afrodité régi emlékeivel, csak kb. onnan, hogy a parti elcsaklizta őt a Hellfaces zsoldoscsapattól.
+
+## Afrodité állapota
+- Kilégzés szerint az élő hajtómű egyfajta begubózott állapotba, sztázisba került, tehát nem halott
+
+## Célok
+- meggyógyítani Afroditét
+- új űrhajó szerzése, Afrodité biztonságba helyezése
+- Astalla az Űrcsiga féle biznisz (térkapu darabok gyűjtése)
+- Geid Baul megkeresése és viszont-bosszú
+- A Kilencek mágikus ékkövek felkutatása (Royo (ő megmaradt?) és Odrienne könnye megvan)
