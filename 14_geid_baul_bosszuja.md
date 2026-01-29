@@ -55,7 +55,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Afrodité nagyon beteg
 - A raktérben valami fura, torz alakot mutat a kamera, de csak egy pillanatra
 
-2026-01-15 
+## 2026-01-15 
 
 - A hangárba ment a csapat, ahol felfordulást találtak, a naftás konténert felfeszegették, az összes rakományt szétszedték
 - Még két robot felbukkant, de könnyű volt kivégezni őket
@@ -70,7 +70,7 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - Zator éppen birkózik egy robottal, amelyik rá próbál csimpaszkodni. Egymás kezeit szorítják
 - Afrodité közli, hogy már amúgy sem bírja sokáig. Nincs benne annyi energia, hogy még egy ugrást végrehajtson, legfeljebb a legközelebbi, ismeretlen bolygóig tudja őket eljuttatni, ami nem is biztos, hogy lakható. De ha megkockáztatják, hogy KÖZVETLENÜL A VELŐJÉBE adagolnak a Sötét Naftából, akkor azzal elérhetik, hogy egy távolabbi ugrást tudjon végrehajtani, de egyúttal megpecsételik a sorsát is. Ha tudnak annyi időt nyerni, hogy időközben a személyiségét ki tudja exportálni egy üres robottestbe, akkor legalább robottest formában Afrodité személyiségének a kópiája velük tud maradni.
 
-Fontos
+### Fontos
 - Ne felejtsétek hogy van még egy élő hajtóművetek, csak nincs beszerelve, és nem tudtok vele kommunikálni, de rá lehet szerelni rádiót
 
 <img width="736" height="410" alt="image" src="https://github.com/user-attachments/assets/db961089-513c-40e8-8db2-a19ace07bb6f" />
