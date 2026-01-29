@@ -73,5 +73,15 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 Fontos
 - Ne felejtsétek hogy van még egy élő hajtóművetek, csak nincs beszerelve, és nem tudtok vele kommunikálni, de rá lehet szerelni rádiót
 
-
 <img width="736" height="410" alt="image" src="https://github.com/user-attachments/assets/db961089-513c-40e8-8db2-a19ace07bb6f" />
+
+2026-01-28
+
+- Folytatódik a harc a két hátsó thruster körül az űrjapán szexrobotok ellen, akik kis fúvókákkal közlekednek és fémdarabokat heggesztettek magukra, hogy harcban védve legyenek.
+
+⭕ TODO: beírni ide, mi történt ⭕
+
+- Ulfur befecskendezi Afrodité magjába a sötét naftát, aki ettől még erőt kap egy utolsó ugrásra
+- "Stannum Aeterno": ezt mondta Afrodité utoljára mielőtt a sötét nafta hatására belépett a hipertérbe
+- Sanctum űrállomást irányozta be Afrodité
+- Afrodité tudatát Kilégzés lementette egy űrjapán szexrobot testébe. Az ő új neve: Perszephoné
