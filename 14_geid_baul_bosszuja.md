@@ -82,20 +82,28 @@ Geid Baul képe jelenik meg felvételről Afrodité fő monitorján
 - a 9-es robot egység próbálja tovább lőni Afroditét az emitterrel, de többen is támadják a partiból
 - végül a parti legyőzi a robotokat és az emittert is megrongálják 
 - az utolsó robotot Kelin lövi le és előtte még üzen rajta keresztül Geid Baulnak, hogy megkeresik
+
+
+### Az utolsó űrugrás
 - Ulfur befecskendezi Afrodité velőjébe a sötét naftát, aki ettől még erőt kap egy utolsó hipertér ugrásra
 - "Stannum Aeterno": ezt mondta Afrodité utoljára mielőtt a sötét nafta hatására belépett a hipertérbe
 - Sanctum űrállomást irányozta be Afrodité
 
-## Perszephoné 
+### Perszephoné 
 - Afrodité tudatát Kilégzés lementette egy űrjapán szexrobot testébe. Az ő új neve: Perszephoné
 - Perszephoné NEM rendelkezik Afrodité régi emlékeivel, csak kb. onnan, hogy a parti elcsaklizta Afroditét a Hellfaces zsoldoscsapattól. Ezzel gyakorlatilag egy új személy jött létre, aki kezd eltérni lassan Afrodité eredeti énjétől.
 
-## Afrodité állapota
+### El Amigo
+- Szerelnek rá rádiót, így tudnak már vele közvetlenül beszélni
+
+### Afrodité állapota
 - Kilégzés szerint az élő hajtómű egyfajta begubózott állapotba, sztázisba került, tehát nem halott.
 
+---
 ## Célok
 - meggyógyítani Afroditét
 - új űrhajó szerzése, Afrodité biztonságba helyezése
+- El Amigo rehabilitálása - esetleg egy másik élő hajtómű segítségével
 - Astalla az Űrcsiga féle biznisz (térkapu darabok gyűjtése)
 - Geid Baul megkeresése és viszont-bosszú
 - A Kilencek mágikus ékkövek felkutatása (Royo (ő megmaradt?) és Odrienne könnye megvan)
